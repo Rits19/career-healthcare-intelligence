@@ -12,7 +12,7 @@ An end-to-end analytics project exploring job-market trends for **statistical pr
 - [ ] **Phase 5 - Healthcare module:** public/synthetic clinical datasets (CDISC-style)
 
 ## Database schema
-`companies` 1-* `jobs` *-* `skills` (via `job_skills`)
+companies (1 to many) jobs (many to many) skills, via job_skills)
 
 ## Run it
 Requires `sqlite3` and Python 3.
