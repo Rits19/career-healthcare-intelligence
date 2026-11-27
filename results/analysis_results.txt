@@ -1,0 +1,150 @@
+=== DATA OVERVIEW ===
+Jobs: 200 | Companies: 10 | Skills: 18 
+
+ min_experience   salary_lpa   
+ Min.   :0.00   Min.   : 5.10  
+ 1st Qu.:2.00   1st Qu.:10.70  
+ Median :5.00   Median :14.30  
+ Mean   :4.07   Mean   :15.05  
+ 3rd Qu.:5.25   3rd Qu.:18.43  
+ Max.   :8.00   Max.   :31.60  
+
+=== SALARY BY ROLE FAMILY (LPA) ===
+              role_family salary_lpa.n salary_lpa.mean salary_lpa.median
+1           Biostatistics         29.0            18.8              19.3
+2          Data Analytics         72.0            11.1              11.1
+3       Data Science / AI         48.0            19.5              19.2
+4 Statistical Programming         51.0            14.3              14.6
+  salary_lpa.sd
+1           4.7
+2           3.0
+3           6.3
+4           3.5
+
+--- One-way ANOVA: does mean salary differ across role families? ---
+             Df Sum Sq Mean Sq F value Pr(>F)    
+role_family   3   2490   829.9    43.2 <2e-16 ***
+Residuals   196   3765    19.2                   
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+--- Kruskal-Wallis (non-parametric check) ---
+
+	Kruskal-Wallis rank sum test
+
+data:  salary_lpa by role_family
+Kruskal-Wallis chi-squared = 79.456, df = 3, p-value < 2.2e-16
+
+
+--- Tukey HSD post-hoc: which pairs differ? ---
+  Tukey multiple comparisons of means
+    95% family-wise confidence level
+
+Fit: aov(formula = salary_lpa ~ role_family, data = jobs)
+
+$role_family
+                                                diff        lwr       upr
+Data Analytics-Biostatistics              -7.6488985 -10.146728 -5.151069
+Data Science / AI-Biostatistics            0.7288793  -1.942239  3.399998
+Statistical Programming-Biostatistics     -4.4448952  -7.086259 -1.803531
+Data Science / AI-Data Analytics           8.3777778   6.261507 10.494048
+Statistical Programming-Data Analytics     3.2040033   1.125414  5.282592
+Statistical Programming-Data Science / AI -5.1737745  -7.457686 -2.889863
+                                              p adj
+Data Analytics-Biostatistics              0.0000000
+Data Science / AI-Biostatistics           0.8942047
+Statistical Programming-Biostatistics     0.0001225
+Data Science / AI-Data Analytics          0.0000000
+Statistical Programming-Data Analytics    0.0005288
+Statistical Programming-Data Science / AI 0.0000001
+
+null device 
+          1 
+
+=== WELCH T-TEST: Remote vs Onsite salary ===
+
+	Welch Two Sample t-test
+
+data:  salary_lpa by work_mode
+t = 0.08727, df = 94.39, p-value = 0.9306
+alternative hypothesis: true difference in means between group Onsite and group Remote is not equal to 0
+95 percent confidence interval:
+ -1.883265  2.056435
+sample estimates:
+mean in group Onsite mean in group Remote 
+            15.07195             14.98537 
+
+(Synthetic data assigns work mode at random, so no real effect is expected.)
+
+=== CHI-SQUARE: industry vs work mode ===
+            
+             Onsite Hybrid Remote
+  CRO            27     26      6
+  Healthcare     19     17     11
+  Pharma         10     11      9
+  Tech           26     23     15
+
+	Pearson's Chi-squared test
+
+data:  tab
+X-squared = 6.2941, df = 6, p-value = 0.3911
+
+
+=== LINEAR REGRESSION: salary_lpa ~ min_experience + role_family + work_mode ===
+
+Call:
+lm(formula = salary_lpa ~ min_experience + role_family + work_mode, 
+    data = jobs)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-4.6808 -1.0311  0.0285  1.0190  5.1800 
+
+Coefficients:
+                                   Estimate Std. Error t value Pr(>|t|)    
+(Intercept)                        10.67728    0.43553  24.515  < 2e-16 ***
+min_experience                      1.74175    0.05351  32.548  < 2e-16 ***
+role_familyData Analytics          -5.96627    0.38513 -15.492  < 2e-16 ***
+role_familyData Science / AI        1.77292    0.41447   4.278 2.97e-05 ***
+role_familyStatistical Programming -3.87390    0.40655  -9.529  < 2e-16 ***
+work_modeHybrid                     0.03579    0.27719   0.129    0.897    
+work_modeRemote                    -0.11346    0.33830  -0.335    0.738    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 1.729 on 193 degrees of freedom
+Multiple R-squared:  0.9078,	Adjusted R-squared:  0.9049 
+F-statistic: 316.7 on 6 and 193 DF,  p-value: < 2.2e-16
+
+
+Approx. 95% confidence intervals:
+                                   2.5 % 97.5 %
+(Intercept)                         9.82  11.54
+min_experience                      1.64   1.85
+role_familyData Analytics          -6.73  -5.21
+role_familyData Science / AI        0.96   2.59
+role_familyStatistical Programming -4.68  -3.07
+work_modeHybrid                    -0.51   0.58
+work_modeRemote                    -0.78   0.55
+null device 
+          1 
+null device 
+          1 
+
+=== TOP SKILLS BY DEMAND ===
+
+               SQL             Python         Regression           Power BI 
+               136                117                102                 72 
+               SAS Hypothesis Testing    Clinical Trials                  R 
+                72                 71                 62                 58 
+        CDISC ADaM         CDISC SDTM 
+                51                 51 
+null device 
+          1 
+
+=== MONTHLY POSTINGS ===
+
+2025-07 2025-08 2025-09 2025-10 2025-11 
+     48      31      44      48      29 
+null device 
+          1 

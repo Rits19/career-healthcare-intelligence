@@ -1,0 +1,19 @@
+skill_id,name,category
+1,SAS,Programming
+2,R,Programming
+3,Python,Programming
+4,SQL,Programming
+5,"CDISC SDTM",Clinical
+6,"CDISC ADaM",Clinical
+7,"TLF Generation",Clinical
+8,"Clinical Trials",Clinical
+9,"Regulatory Submissions",Clinical
+10,"Hypothesis Testing",Statistics
+11,Regression,Statistics
+12,"Survival Analysis",Statistics
+13,"Power BI",BI
+14,Tableau,BI
+15,Streamlit,BI
+16,"Machine Learning",AI
+17,NLP,AI
+18,LLMs,AI
