@@ -1,0 +1,1082 @@
+job_id,skill,skill_category
+1,Power BI,BI
+1,SQL,Programming
+1,Regression,Statistics
+2,SAS,Programming
+2,CDISC SDTM,Clinical
+2,SQL,Programming
+2,CDISC ADaM,Clinical
+2,TLF Generation,Clinical
+2,Regulatory Submissions,Clinical
+3,Python,Programming
+3,NLP,AI
+3,Machine Learning,AI
+4,SAS,Programming
+4,CDISC SDTM,Clinical
+4,CDISC ADaM,Clinical
+4,TLF Generation,Clinical
+4,Regulatory Submissions,Clinical
+5,Power BI,BI
+5,SQL,Programming
+5,Tableau,BI
+6,SAS,Programming
+6,CDISC SDTM,Clinical
+6,R,Programming
+6,CDISC ADaM,Clinical
+6,TLF Generation,Clinical
+6,Clinical Trials,Clinical
+7,Regression,Statistics
+7,SAS,Programming
+7,Hypothesis Testing,Statistics
+7,Clinical Trials,Clinical
+8,SQL,Programming
+8,Python,Programming
+8,Machine Learning,AI
+8,LLMs,AI
+9,Power BI,BI
+9,SQL,Programming
+9,Python,Programming
+10,Power BI,BI
+10,SQL,Programming
+10,Python,Programming
+11,Streamlit,BI
+11,Regression,Statistics
+11,Python,Programming
+11,Machine Learning,AI
+11,SQL,Programming
+11,NLP,AI
+11,LLMs,AI
+12,Regression,Statistics
+12,Survival Analysis,Statistics
+12,R,Programming
+12,SAS,Programming
+12,Hypothesis Testing,Statistics
+12,Clinical Trials,Clinical
+13,Streamlit,BI
+13,Regression,Statistics
+13,Python,Programming
+13,Machine Learning,AI
+13,SQL,Programming
+13,NLP,AI
+13,LLMs,AI
+14,Regression,Statistics
+14,Python,Programming
+14,Machine Learning,AI
+14,SQL,Programming
+14,NLP,AI
+14,LLMs,AI
+15,SAS,Programming
+15,CDISC SDTM,Clinical
+15,CDISC ADaM,Clinical
+15,TLF Generation,Clinical
+15,Regulatory Submissions,Clinical
+16,Tableau,BI
+16,Power BI,BI
+16,SQL,Programming
+16,Regression,Statistics
+17,SAS,Programming
+17,CDISC SDTM,Clinical
+17,SQL,Programming
+17,CDISC ADaM,Clinical
+17,TLF Generation,Clinical
+18,Regression,Statistics
+18,Survival Analysis,Statistics
+18,Python,Programming
+18,R,Programming
+18,SAS,Programming
+18,Hypothesis Testing,Statistics
+18,Clinical Trials,Clinical
+19,Regression,Statistics
+19,SQL,Programming
+19,Python,Programming
+19,Tableau,BI
+19,Power BI,BI
+19,Hypothesis Testing,Statistics
+20,SAS,Programming
+20,CDISC SDTM,Clinical
+20,SQL,Programming
+20,CDISC ADaM,Clinical
+20,TLF Generation,Clinical
+20,Clinical Trials,Clinical
+21,Streamlit,BI
+21,Regression,Statistics
+21,Python,Programming
+21,Machine Learning,AI
+21,SQL,Programming
+21,NLP,AI
+21,LLMs,AI
+22,Power BI,BI
+22,SQL,Programming
+22,Regression,Statistics
+23,Power BI,BI
+23,SQL,Programming
+23,Hypothesis Testing,Statistics
+23,Tableau,BI
+24,Regression,Statistics
+24,Python,Programming
+24,SQL,Programming
+24,Machine Learning,AI
+25,Streamlit,BI
+25,Regression,Statistics
+25,Python,Programming
+25,Machine Learning,AI
+25,SQL,Programming
+25,NLP,AI
+25,LLMs,AI
+26,SAS,Programming
+26,CDISC SDTM,Clinical
+26,SQL,Programming
+26,R,Programming
+26,CDISC ADaM,Clinical
+26,TLF Generation,Clinical
+26,Clinical Trials,Clinical
+27,Regression,Statistics
+27,SQL,Programming
+27,Python,Programming
+27,Tableau,BI
+27,Power BI,BI
+27,Hypothesis Testing,Statistics
+28,SQL,Programming
+28,Python,Programming
+28,Machine Learning,AI
+29,Streamlit,BI
+29,Regression,Statistics
+29,Python,Programming
+29,Machine Learning,AI
+29,SQL,Programming
+29,NLP,AI
+29,LLMs,AI
+30,TLF Generation,Clinical
+30,SAS,Programming
+30,CDISC SDTM,Clinical
+30,Clinical Trials,Clinical
+30,SQL,Programming
+30,R,Programming
+30,CDISC ADaM,Clinical
+30,Regulatory Submissions,Clinical
+31,Streamlit,BI
+31,Regression,Statistics
+31,Python,Programming
+31,Machine Learning,AI
+31,SQL,Programming
+32,Regression,Statistics
+32,SQL,Programming
+32,Python,Programming
+32,Tableau,BI
+32,Power BI,BI
+32,Hypothesis Testing,Statistics
+33,Streamlit,BI
+33,SQL,Programming
+33,Python,Programming
+33,Machine Learning,AI
+34,Streamlit,BI
+34,Python,Programming
+34,Machine Learning,AI
+34,SQL,Programming
+34,LLMs,AI
+35,SAS,Programming
+35,CDISC SDTM,Clinical
+35,SQL,Programming
+35,R,Programming
+35,CDISC ADaM,Clinical
+35,TLF Generation,Clinical
+35,Regulatory Submissions,Clinical
+36,SAS,Programming
+36,CDISC SDTM,Clinical
+36,R,Programming
+36,CDISC ADaM,Clinical
+36,TLF Generation,Clinical
+36,Clinical Trials,Clinical
+37,Tableau,BI
+37,Power BI,BI
+37,SQL,Programming
+37,Python,Programming
+38,TLF Generation,Clinical
+38,SAS,Programming
+38,CDISC SDTM,Clinical
+38,Clinical Trials,Clinical
+38,SQL,Programming
+38,R,Programming
+38,CDISC ADaM,Clinical
+38,Regulatory Submissions,Clinical
+39,Streamlit,BI
+39,Regression,Statistics
+39,Python,Programming
+39,Machine Learning,AI
+39,SQL,Programming
+39,NLP,AI
+39,LLMs,AI
+40,Regression,Statistics
+40,SQL,Programming
+40,Python,Programming
+40,Tableau,BI
+40,Power BI,BI
+40,Hypothesis Testing,Statistics
+41,Regression,Statistics
+41,Python,Programming
+41,SQL,Programming
+41,Machine Learning,AI
+42,Streamlit,BI
+42,Regression,Statistics
+42,Python,Programming
+42,Machine Learning,AI
+42,SQL,Programming
+42,LLMs,AI
+43,SAS,Programming
+43,CDISC SDTM,Clinical
+43,SQL,Programming
+43,CDISC ADaM,Clinical
+43,TLF Generation,Clinical
+43,Regulatory Submissions,Clinical
+43,Clinical Trials,Clinical
+44,Regression,Statistics
+44,SQL,Programming
+44,Python,Programming
+44,Power BI,BI
+44,Hypothesis Testing,Statistics
+45,Regression,Statistics
+45,SQL,Programming
+45,Python,Programming
+45,Tableau,BI
+45,Power BI,BI
+45,Hypothesis Testing,Statistics
+46,Regression,Statistics
+46,Python,Programming
+46,R,Programming
+46,SAS,Programming
+46,Hypothesis Testing,Statistics
+46,Clinical Trials,Clinical
+47,Power BI,BI
+47,SQL,Programming
+47,Hypothesis Testing,Statistics
+47,Python,Programming
+48,SAS,Programming
+48,CDISC SDTM,Clinical
+48,R,Programming
+48,CDISC ADaM,Clinical
+48,TLF Generation,Clinical
+48,Regulatory Submissions,Clinical
+49,SAS,Programming
+49,CDISC SDTM,Clinical
+49,CDISC ADaM,Clinical
+49,TLF Generation,Clinical
+49,Regulatory Submissions,Clinical
+50,SQL,Programming
+50,Python,Programming
+50,Tableau,BI
+50,Power BI,BI
+50,Hypothesis Testing,Statistics
+51,Regression,Statistics
+51,Python,Programming
+51,Survival Analysis,Statistics
+51,R,Programming
+51,SAS,Programming
+51,Hypothesis Testing,Statistics
+51,Clinical Trials,Clinical
+52,SAS,Programming
+52,CDISC SDTM,Clinical
+52,R,Programming
+52,CDISC ADaM,Clinical
+52,TLF Generation,Clinical
+52,Regulatory Submissions,Clinical
+52,Clinical Trials,Clinical
+53,Power BI,BI
+53,SQL,Programming
+53,Python,Programming
+53,Regression,Statistics
+54,Regression,Statistics
+54,Survival Analysis,Statistics
+54,Python,Programming
+54,Hypothesis Testing,Statistics
+54,Clinical Trials,Clinical
+55,Regression,Statistics
+55,SAS,Programming
+55,Hypothesis Testing,Statistics
+55,Clinical Trials,Clinical
+56,SAS,Programming
+56,CDISC SDTM,Clinical
+56,SQL,Programming
+56,R,Programming
+56,CDISC ADaM,Clinical
+56,TLF Generation,Clinical
+56,Clinical Trials,Clinical
+57,Regression,Statistics
+57,Python,Programming
+57,Survival Analysis,Statistics
+57,R,Programming
+57,SAS,Programming
+57,Hypothesis Testing,Statistics
+57,Clinical Trials,Clinical
+58,Regression,Statistics
+58,Survival Analysis,Statistics
+58,Python,Programming
+58,R,Programming
+58,SAS,Programming
+58,Hypothesis Testing,Statistics
+58,Clinical Trials,Clinical
+59,Streamlit,BI
+59,Regression,Statistics
+59,Python,Programming
+59,Machine Learning,AI
+59,SQL,Programming
+59,NLP,AI
+59,LLMs,AI
+60,Tableau,BI
+60,Power BI,BI
+60,SQL,Programming
+60,Python,Programming
+61,SAS,Programming
+61,CDISC SDTM,Clinical
+61,SQL,Programming
+61,R,Programming
+61,CDISC ADaM,Clinical
+61,TLF Generation,Clinical
+61,Regulatory Submissions,Clinical
+62,Regression,Statistics
+62,Python,Programming
+62,NLP,AI
+62,Machine Learning,AI
+63,Streamlit,BI
+63,Regression,Statistics
+63,Python,Programming
+63,Machine Learning,AI
+63,LLMs,AI
+64,Regression,Statistics
+64,SQL,Programming
+64,Python,Programming
+64,Tableau,BI
+64,Power BI,BI
+65,Regression,Statistics
+65,SQL,Programming
+65,Python,Programming
+65,Tableau,BI
+65,Power BI,BI
+65,Hypothesis Testing,Statistics
+66,Regression,Statistics
+66,Survival Analysis,Statistics
+66,R,Programming
+66,SAS,Programming
+66,Hypothesis Testing,Statistics
+66,Clinical Trials,Clinical
+67,Regression,Statistics
+67,SQL,Programming
+67,Python,Programming
+67,Tableau,BI
+67,Power BI,BI
+67,Hypothesis Testing,Statistics
+68,Regression,Statistics
+68,Survival Analysis,Statistics
+68,R,Programming
+68,SAS,Programming
+68,Hypothesis Testing,Statistics
+68,Clinical Trials,Clinical
+69,SAS,Programming
+69,CDISC SDTM,Clinical
+69,SQL,Programming
+69,CDISC ADaM,Clinical
+69,TLF Generation,Clinical
+69,Regulatory Submissions,Clinical
+69,Clinical Trials,Clinical
+70,Regression,Statistics
+70,SQL,Programming
+70,Tableau,BI
+70,Power BI,BI
+70,Hypothesis Testing,Statistics
+71,TLF Generation,Clinical
+71,SAS,Programming
+71,CDISC SDTM,Clinical
+71,Clinical Trials,Clinical
+71,SQL,Programming
+71,R,Programming
+71,CDISC ADaM,Clinical
+71,Regulatory Submissions,Clinical
+72,Regression,Statistics
+72,Python,Programming
+72,R,Programming
+72,Hypothesis Testing,Statistics
+72,Clinical Trials,Clinical
+73,Power BI,BI
+73,SQL,Programming
+73,Tableau,BI
+74,SQL,Programming
+74,Python,Programming
+74,Machine Learning,AI
+75,Power BI,BI
+75,SQL,Programming
+75,Python,Programming
+76,Regression,Statistics
+76,SQL,Programming
+76,Python,Programming
+76,Tableau,BI
+76,Power BI,BI
+76,Hypothesis Testing,Statistics
+77,Regression,Statistics
+77,R,Programming
+77,SAS,Programming
+77,Hypothesis Testing,Statistics
+77,Clinical Trials,Clinical
+78,Regression,Statistics
+78,Python,Programming
+78,Machine Learning,AI
+78,SQL,Programming
+78,NLP,AI
+78,LLMs,AI
+79,Regression,Statistics
+79,SQL,Programming
+79,Python,Programming
+79,Tableau,BI
+79,Power BI,BI
+79,Hypothesis Testing,Statistics
+80,SAS,Programming
+80,CDISC SDTM,Clinical
+80,SQL,Programming
+80,R,Programming
+80,CDISC ADaM,Clinical
+80,TLF Generation,Clinical
+80,Regulatory Submissions,Clinical
+81,Power BI,BI
+81,SQL,Programming
+81,Python,Programming
+82,Regression,Statistics
+82,Python,Programming
+82,Machine Learning,AI
+82,LLMs,AI
+83,SQL,Programming
+83,Python,Programming
+83,Tableau,BI
+83,Power BI,BI
+83,Hypothesis Testing,Statistics
+84,TLF Generation,Clinical
+84,SAS,Programming
+84,CDISC SDTM,Clinical
+84,Clinical Trials,Clinical
+84,SQL,Programming
+84,R,Programming
+84,CDISC ADaM,Clinical
+84,Regulatory Submissions,Clinical
+85,Power BI,BI
+85,SQL,Programming
+85,Hypothesis Testing,Statistics
+85,Python,Programming
+86,Power BI,BI
+86,SQL,Programming
+86,Python,Programming
+87,Streamlit,BI
+87,Regression,Statistics
+87,Python,Programming
+87,Machine Learning,AI
+87,NLP,AI
+87,LLMs,AI
+88,SQL,Programming
+88,Python,Programming
+88,Tableau,BI
+88,Power BI,BI
+88,Hypothesis Testing,Statistics
+89,Python,Programming
+89,Machine Learning,AI
+89,LLMs,AI
+90,Tableau,BI
+90,Power BI,BI
+90,SQL,Programming
+90,Python,Programming
+91,Regression,Statistics
+91,Python,Programming
+91,NLP,AI
+91,Machine Learning,AI
+92,SAS,Programming
+92,CDISC SDTM,Clinical
+92,R,Programming
+92,CDISC ADaM,Clinical
+92,TLF Generation,Clinical
+93,Regression,Statistics
+93,Survival Analysis,Statistics
+93,Python,Programming
+93,R,Programming
+93,Hypothesis Testing,Statistics
+93,Clinical Trials,Clinical
+94,Regression,Statistics
+94,Python,Programming
+94,Machine Learning,AI
+94,NLP,AI
+94,LLMs,AI
+95,TLF Generation,Clinical
+95,SAS,Programming
+95,CDISC SDTM,Clinical
+95,Clinical Trials,Clinical
+95,SQL,Programming
+95,R,Programming
+95,CDISC ADaM,Clinical
+95,Regulatory Submissions,Clinical
+96,Regression,Statistics
+96,SQL,Programming
+96,Python,Programming
+96,Tableau,BI
+96,Power BI,BI
+96,Hypothesis Testing,Statistics
+97,Power BI,BI
+97,SQL,Programming
+97,Hypothesis Testing,Statistics
+97,Python,Programming
+98,SQL,Programming
+98,Python,Programming
+98,Tableau,BI
+98,Power BI,BI
+98,Hypothesis Testing,Statistics
+99,Regression,Statistics
+99,SQL,Programming
+99,Python,Programming
+99,Tableau,BI
+99,Power BI,BI
+100,Regression,Statistics
+100,Python,Programming
+100,Machine Learning,AI
+100,NLP,AI
+100,LLMs,AI
+101,Regression,Statistics
+101,SQL,Programming
+101,Tableau,BI
+101,Power BI,BI
+101,Hypothesis Testing,Statistics
+102,Regression,Statistics
+102,Python,Programming
+102,Survival Analysis,Statistics
+102,R,Programming
+102,SAS,Programming
+102,Hypothesis Testing,Statistics
+102,Clinical Trials,Clinical
+103,SAS,Programming
+103,CDISC SDTM,Clinical
+103,SQL,Programming
+103,R,Programming
+103,CDISC ADaM,Clinical
+103,TLF Generation,Clinical
+103,Clinical Trials,Clinical
+104,SAS,Programming
+104,CDISC SDTM,Clinical
+104,SQL,Programming
+104,CDISC ADaM,Clinical
+104,TLF Generation,Clinical
+105,Regression,Statistics
+105,Survival Analysis,Statistics
+105,Python,Programming
+105,R,Programming
+105,SAS,Programming
+105,Hypothesis Testing,Statistics
+105,Clinical Trials,Clinical
+106,Streamlit,BI
+106,Python,Programming
+106,Machine Learning,AI
+106,SQL,Programming
+106,LLMs,AI
+107,SAS,Programming
+107,CDISC SDTM,Clinical
+107,SQL,Programming
+107,R,Programming
+107,CDISC ADaM,Clinical
+107,TLF Generation,Clinical
+107,Clinical Trials,Clinical
+108,Power BI,BI
+108,SQL,Programming
+108,Python,Programming
+108,Regression,Statistics
+109,SAS,Programming
+109,CDISC SDTM,Clinical
+109,R,Programming
+109,CDISC ADaM,Clinical
+109,TLF Generation,Clinical
+109,Regulatory Submissions,Clinical
+109,Clinical Trials,Clinical
+110,Regression,Statistics
+110,SQL,Programming
+110,Python,Programming
+110,Tableau,BI
+110,Power BI,BI
+110,Hypothesis Testing,Statistics
+111,Regression,Statistics
+111,SQL,Programming
+111,Python,Programming
+111,Tableau,BI
+111,Power BI,BI
+111,Hypothesis Testing,Statistics
+112,Power BI,BI
+112,SQL,Programming
+112,Hypothesis Testing,Statistics
+112,Tableau,BI
+113,Regression,Statistics
+113,Survival Analysis,Statistics
+113,Python,Programming
+113,R,Programming
+113,SAS,Programming
+113,Hypothesis Testing,Statistics
+113,Clinical Trials,Clinical
+114,Regression,Statistics
+114,SQL,Programming
+114,Tableau,BI
+114,Power BI,BI
+114,Hypothesis Testing,Statistics
+115,SAS,Programming
+115,CDISC SDTM,Clinical
+115,SQL,Programming
+115,R,Programming
+115,CDISC ADaM,Clinical
+115,TLF Generation,Clinical
+115,Clinical Trials,Clinical
+116,Power BI,BI
+116,SQL,Programming
+116,Hypothesis Testing,Statistics
+117,Regression,Statistics
+117,SQL,Programming
+117,Python,Programming
+117,Tableau,BI
+117,Power BI,BI
+117,Hypothesis Testing,Statistics
+118,Power BI,BI
+118,SQL,Programming
+118,Hypothesis Testing,Statistics
+118,Regression,Statistics
+119,Streamlit,BI
+119,Regression,Statistics
+119,Python,Programming
+119,Machine Learning,AI
+119,SQL,Programming
+119,NLP,AI
+119,LLMs,AI
+120,Streamlit,BI
+120,Python,Programming
+120,NLP,AI
+120,Machine Learning,AI
+121,Regression,Statistics
+121,Python,Programming
+121,Machine Learning,AI
+121,NLP,AI
+121,LLMs,AI
+122,Streamlit,BI
+122,Regression,Statistics
+122,Python,Programming
+122,Machine Learning,AI
+122,SQL,Programming
+122,NLP,AI
+123,SAS,Programming
+123,CDISC SDTM,Clinical
+123,SQL,Programming
+123,CDISC ADaM,Clinical
+123,TLF Generation,Clinical
+123,Regulatory Submissions,Clinical
+124,Power BI,BI
+124,SQL,Programming
+124,Hypothesis Testing,Statistics
+124,Tableau,BI
+125,Power BI,BI
+125,SQL,Programming
+125,Python,Programming
+126,SQL,Programming
+126,Python,Programming
+126,NLP,AI
+126,Machine Learning,AI
+127,SAS,Programming
+127,CDISC SDTM,Clinical
+127,R,Programming
+127,CDISC ADaM,Clinical
+127,TLF Generation,Clinical
+127,Clinical Trials,Clinical
+128,Streamlit,BI
+128,Regression,Statistics
+128,Python,Programming
+128,Machine Learning,AI
+128,SQL,Programming
+129,SAS,Programming
+129,CDISC SDTM,Clinical
+129,R,Programming
+129,CDISC ADaM,Clinical
+129,TLF Generation,Clinical
+129,Regulatory Submissions,Clinical
+129,Clinical Trials,Clinical
+130,SQL,Programming
+130,Python,Programming
+130,Tableau,BI
+130,Power BI,BI
+130,Hypothesis Testing,Statistics
+131,Regression,Statistics
+131,Python,Programming
+131,Survival Analysis,Statistics
+131,R,Programming
+131,SAS,Programming
+131,Hypothesis Testing,Statistics
+131,Clinical Trials,Clinical
+132,TLF Generation,Clinical
+132,SAS,Programming
+132,CDISC SDTM,Clinical
+132,Clinical Trials,Clinical
+132,SQL,Programming
+132,R,Programming
+132,CDISC ADaM,Clinical
+132,Regulatory Submissions,Clinical
+133,Streamlit,BI
+133,Regression,Statistics
+133,Python,Programming
+133,Machine Learning,AI
+133,SQL,Programming
+133,NLP,AI
+134,Regression,Statistics
+134,Survival Analysis,Statistics
+134,Python,Programming
+134,R,Programming
+134,Hypothesis Testing,Statistics
+134,Clinical Trials,Clinical
+135,Power BI,BI
+135,SQL,Programming
+135,Hypothesis Testing,Statistics
+135,Regression,Statistics
+136,SAS,Programming
+136,CDISC SDTM,Clinical
+136,R,Programming
+136,CDISC ADaM,Clinical
+136,TLF Generation,Clinical
+136,Regulatory Submissions,Clinical
+136,Clinical Trials,Clinical
+137,Streamlit,BI
+137,Python,Programming
+137,NLP,AI
+137,Machine Learning,AI
+138,Regression,Statistics
+138,SQL,Programming
+138,Python,Programming
+138,Tableau,BI
+138,Power BI,BI
+138,Hypothesis Testing,Statistics
+139,Power BI,BI
+139,SQL,Programming
+139,Hypothesis Testing,Statistics
+139,Regression,Statistics
+140,SAS,Programming
+140,CDISC SDTM,Clinical
+140,R,Programming
+140,CDISC ADaM,Clinical
+140,TLF Generation,Clinical
+140,Regulatory Submissions,Clinical
+140,Clinical Trials,Clinical
+141,Power BI,BI
+141,SQL,Programming
+141,Hypothesis Testing,Statistics
+141,Tableau,BI
+142,Power BI,BI
+142,SQL,Programming
+142,Hypothesis Testing,Statistics
+142,Regression,Statistics
+143,SAS,Programming
+143,CDISC SDTM,Clinical
+143,SQL,Programming
+143,R,Programming
+143,CDISC ADaM,Clinical
+143,TLF Generation,Clinical
+143,Regulatory Submissions,Clinical
+144,Regression,Statistics
+144,Python,Programming
+144,R,Programming
+144,SAS,Programming
+144,Hypothesis Testing,Statistics
+144,Clinical Trials,Clinical
+145,Regression,Statistics
+145,SQL,Programming
+145,Tableau,BI
+145,Power BI,BI
+145,Hypothesis Testing,Statistics
+146,Streamlit,BI
+146,Regression,Statistics
+146,Python,Programming
+146,Machine Learning,AI
+146,SQL,Programming
+146,NLP,AI
+147,Regression,Statistics
+147,SQL,Programming
+147,Python,Programming
+147,Tableau,BI
+147,Power BI,BI
+148,Regression,Statistics
+148,Python,Programming
+148,Machine Learning,AI
+148,SQL,Programming
+148,NLP,AI
+149,Regression,Statistics
+149,SQL,Programming
+149,Python,Programming
+149,Tableau,BI
+149,Power BI,BI
+150,SAS,Programming
+150,CDISC SDTM,Clinical
+150,SQL,Programming
+150,CDISC ADaM,Clinical
+150,TLF Generation,Clinical
+150,Regulatory Submissions,Clinical
+151,TLF Generation,Clinical
+151,SAS,Programming
+151,CDISC SDTM,Clinical
+151,Clinical Trials,Clinical
+151,SQL,Programming
+151,R,Programming
+151,CDISC ADaM,Clinical
+151,Regulatory Submissions,Clinical
+152,Power BI,BI
+152,SQL,Programming
+152,Regression,Statistics
+153,Tableau,BI
+153,Power BI,BI
+153,SQL,Programming
+153,Python,Programming
+154,Regression,Statistics
+154,Survival Analysis,Statistics
+154,SAS,Programming
+154,Hypothesis Testing,Statistics
+154,Clinical Trials,Clinical
+155,Streamlit,BI
+155,Regression,Statistics
+155,Python,Programming
+155,Machine Learning,AI
+155,SQL,Programming
+155,NLP,AI
+155,LLMs,AI
+156,SAS,Programming
+156,CDISC SDTM,Clinical
+156,SQL,Programming
+156,CDISC ADaM,Clinical
+156,TLF Generation,Clinical
+156,Regulatory Submissions,Clinical
+156,Clinical Trials,Clinical
+157,SAS,Programming
+157,CDISC SDTM,Clinical
+157,SQL,Programming
+157,R,Programming
+157,CDISC ADaM,Clinical
+157,TLF Generation,Clinical
+157,Clinical Trials,Clinical
+158,Python,Programming
+158,NLP,AI
+158,Machine Learning,AI
+158,LLMs,AI
+159,SAS,Programming
+159,CDISC SDTM,Clinical
+159,R,Programming
+159,CDISC ADaM,Clinical
+159,TLF Generation,Clinical
+159,Regulatory Submissions,Clinical
+160,Regression,Statistics
+160,SAS,Programming
+160,Hypothesis Testing,Statistics
+160,Clinical Trials,Clinical
+161,Regression,Statistics
+161,SQL,Programming
+161,Python,Programming
+161,Tableau,BI
+161,Power BI,BI
+161,Hypothesis Testing,Statistics
+162,SAS,Programming
+162,CDISC SDTM,Clinical
+162,SQL,Programming
+162,CDISC ADaM,Clinical
+162,TLF Generation,Clinical
+162,Clinical Trials,Clinical
+163,Regression,Statistics
+163,Python,Programming
+163,Machine Learning,AI
+163,NLP,AI
+163,LLMs,AI
+164,Streamlit,BI
+164,Python,Programming
+164,Machine Learning,AI
+164,SQL,Programming
+164,NLP,AI
+164,LLMs,AI
+165,SAS,Programming
+165,CDISC SDTM,Clinical
+165,R,Programming
+165,CDISC ADaM,Clinical
+165,TLF Generation,Clinical
+165,Regulatory Submissions,Clinical
+166,Tableau,BI
+166,Power BI,BI
+166,SQL,Programming
+166,Python,Programming
+167,SAS,Programming
+167,CDISC SDTM,Clinical
+167,CDISC ADaM,Clinical
+167,TLF Generation,Clinical
+167,Regulatory Submissions,Clinical
+167,Clinical Trials,Clinical
+168,Power BI,BI
+168,SQL,Programming
+168,Tableau,BI
+169,Regression,Statistics
+169,SQL,Programming
+169,Python,Programming
+169,Tableau,BI
+169,Power BI,BI
+169,Hypothesis Testing,Statistics
+170,Power BI,BI
+170,SQL,Programming
+170,Python,Programming
+171,Regression,Statistics
+171,Survival Analysis,Statistics
+171,Python,Programming
+171,R,Programming
+171,Hypothesis Testing,Statistics
+171,Clinical Trials,Clinical
+172,Regression,Statistics
+172,SQL,Programming
+172,Python,Programming
+172,Tableau,BI
+172,Power BI,BI
+172,Hypothesis Testing,Statistics
+173,SAS,Programming
+173,CDISC SDTM,Clinical
+173,SQL,Programming
+173,CDISC ADaM,Clinical
+173,TLF Generation,Clinical
+173,Regulatory Submissions,Clinical
+173,Clinical Trials,Clinical
+174,Regression,Statistics
+174,Python,Programming
+174,Hypothesis Testing,Statistics
+174,Clinical Trials,Clinical
+175,Streamlit,BI
+175,Python,Programming
+175,NLP,AI
+175,Machine Learning,AI
+176,SAS,Programming
+176,CDISC SDTM,Clinical
+176,SQL,Programming
+176,R,Programming
+176,CDISC ADaM,Clinical
+176,TLF Generation,Clinical
+176,Clinical Trials,Clinical
+177,Regression,Statistics
+177,SQL,Programming
+177,Python,Programming
+177,Tableau,BI
+177,Power BI,BI
+177,Hypothesis Testing,Statistics
+178,Tableau,BI
+178,Power BI,BI
+178,SQL,Programming
+178,Regression,Statistics
+179,Regression,Statistics
+179,SQL,Programming
+179,Python,Programming
+179,Tableau,BI
+179,Power BI,BI
+180,Python,Programming
+180,Machine Learning,AI
+180,LLMs,AI
+181,Python,Programming
+181,NLP,AI
+181,Machine Learning,AI
+181,LLMs,AI
+182,Streamlit,BI
+182,Regression,Statistics
+182,Python,Programming
+182,Machine Learning,AI
+182,SQL,Programming
+182,LLMs,AI
+183,Power BI,BI
+183,SQL,Programming
+183,Hypothesis Testing,Statistics
+183,Tableau,BI
+184,SAS,Programming
+184,CDISC SDTM,Clinical
+184,SQL,Programming
+184,R,Programming
+184,CDISC ADaM,Clinical
+184,TLF Generation,Clinical
+184,Clinical Trials,Clinical
+185,Regression,Statistics
+185,Survival Analysis,Statistics
+185,Python,Programming
+185,R,Programming
+185,SAS,Programming
+185,Hypothesis Testing,Statistics
+185,Clinical Trials,Clinical
+186,Power BI,BI
+186,SQL,Programming
+186,Regression,Statistics
+187,Regression,Statistics
+187,Python,Programming
+187,Machine Learning,AI
+187,SQL,Programming
+187,NLP,AI
+187,LLMs,AI
+188,SAS,Programming
+188,CDISC SDTM,Clinical
+188,R,Programming
+188,CDISC ADaM,Clinical
+188,TLF Generation,Clinical
+189,TLF Generation,Clinical
+189,SAS,Programming
+189,CDISC SDTM,Clinical
+189,Clinical Trials,Clinical
+189,SQL,Programming
+189,R,Programming
+189,CDISC ADaM,Clinical
+189,Regulatory Submissions,Clinical
+190,Tableau,BI
+190,Power BI,BI
+190,SQL,Programming
+190,Python,Programming
+191,Regression,Statistics
+191,Python,Programming
+191,R,Programming
+191,SAS,Programming
+191,Hypothesis Testing,Statistics
+191,Clinical Trials,Clinical
+192,Power BI,BI
+192,SQL,Programming
+192,Hypothesis Testing,Statistics
+193,Regression,Statistics
+193,SQL,Programming
+193,Python,Programming
+193,Tableau,BI
+193,Power BI,BI
+194,Streamlit,BI
+194,Regression,Statistics
+194,Python,Programming
+194,Machine Learning,AI
+194,SQL,Programming
+194,LLMs,AI
+195,SAS,Programming
+195,CDISC SDTM,Clinical
+195,CDISC ADaM,Clinical
+195,TLF Generation,Clinical
+195,Regulatory Submissions,Clinical
+196,Regression,Statistics
+196,Survival Analysis,Statistics
+196,Python,Programming
+196,R,Programming
+196,Hypothesis Testing,Statistics
+196,Clinical Trials,Clinical
+197,TLF Generation,Clinical
+197,SAS,Programming
+197,CDISC SDTM,Clinical
+197,Clinical Trials,Clinical
+197,SQL,Programming
+197,R,Programming
+197,CDISC ADaM,Clinical
+197,Regulatory Submissions,Clinical
+198,TLF Generation,Clinical
+198,SAS,Programming
+198,CDISC SDTM,Clinical
+198,Clinical Trials,Clinical
+198,SQL,Programming
+198,R,Programming
+198,CDISC ADaM,Clinical
+198,Regulatory Submissions,Clinical
+199,Regression,Statistics
+199,Python,Programming
+199,Survival Analysis,Statistics
+199,R,Programming
+199,SAS,Programming
+199,Hypothesis Testing,Statistics
+199,Clinical Trials,Clinical
+200,Regression,Statistics
+200,Survival Analysis,Statistics
+200,Python,Programming
+200,R,Programming
+200,Hypothesis Testing,Statistics
+200,Clinical Trials,Clinical

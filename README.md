@@ -9,7 +9,7 @@ I want to work in statistical programming and biostatistics, so I started wonder
 - [x] **Phase 1: SQL database.** Tables for companies, jobs and skills, plus eight analysis queries
 - [x] **Phase 2: R analysis.** Salary comparisons, hypothesis tests, regression
 - [x] **Phase 3: Skill extraction and CV matching.** Python
-- [ ] **Phase 4: Dashboard.** Streamlit or Power BI
+- [ ] **Phase 4: Dashboards.** Streamlit app is done, Power BI report is in progress
 - [ ] **Phase 5: Healthcare module.** Public or synthetic clinical data, CDISC style
 
 ## What's in the folders
@@ -20,6 +20,8 @@ scripts/    the generators that create the synthetic data
 data/       CSV files, job descriptions, extracted skills, sample CV
 R/          analysis script (Phase 2)
 python/     skill extractor and CV matcher (Phase 3)
+dashboard/  Streamlit app (Phase 4)
+powerbi/    prepared tables and a build guide for the Power BI report (Phase 4)
 plots/      charts from the R script
 results/    text output from the R and Python scripts
 ```
@@ -45,6 +47,11 @@ python3 python/03_extract_and_evaluate.py
 python3 python/04_cv_matcher.py
 ```
 To try your own CV, save it as a text file and run `python3 python/04_cv_matcher.py my_cv.txt`.
+
+**Phase 4** (Streamlit dashboard) needs `pip install -r requirements.txt` first:
+```bash
+streamlit run dashboard/app.py
+```
 
 ## Phase 2: what I tested in R
 
@@ -83,10 +90,17 @@ What I learned from where it went wrong:
 
 `python/04_cv_matcher.py` takes a CV, finds its skills, and scores every job by the share of required skills the CV covers. I tested it with a made-up CV (`data/sample_cv.txt`). Data Analytics roles matched about 85% on average, while Statistical Programming roles matched only about 20%, because the CV has no SAS, CDISC or TLF skills. That is exactly the kind of gap I wanted the tool to show.
 
+## Phase 4: dashboards
+
+I built the same story twice, because analytics roles use both kinds of tools.
+
+**Streamlit app** (`dashboard/app.py`): four tabs for an overview, salary, skills and the CV matcher. The sidebar filters (role family, industry, work mode, experience) change every chart. In the CV tab you can paste your own skills and see which jobs fit and what's missing.
+
+**Power BI report** (`powerbi/`): I prepared three clean tables and wrote down the data model, the DAX measures and the page layout in `POWERBI_GUIDE.md`, so the report can be rebuilt from scratch.
+
 ## What I'd do next
 
 - Replace the keyword lists with an NLP or LLM approach and compare it against the F1 score above
-- Build a small dashboard so the results aren't just text files
 - Add a healthcare dataset in Phase 5 (public or synthetic only)
 
 ## SQL topics practised

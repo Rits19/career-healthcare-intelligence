@@ -1,0 +1,201 @@
+job_id,title,role_family,company,industry,city,work_mode,min_experience,experience_band,experience_band_order,salary_lpa,posted_date
+1,Data Analyst,Data Analytics,TrialWorks CRO,CRO,Pune,Hybrid,3,2-4 yrs,2,10.6,2025-11-17
+2,Statistical Programmer,Statistical Programming,ClinEdge Research,CRO,Bengaluru,Hybrid,0,0-1 yrs,1,8.1,2025-10-16
+3,Data Scientist,Data Science / AI,Medisphere CRO,CRO,Hyderabad,Remote,6,5+ yrs,3,22.2,2025-09-25
+4,Senior Statistical Programmer,Statistical Programming,Veritas Health AI,Tech,Ahmedabad,Hybrid,5,5+ yrs,3,17.4,2025-10-05
+5,Healthcare Data Analyst,Data Analytics,Veritas Health AI,Tech,Ahmedabad,Onsite,3,2-4 yrs,2,9.4,2025-09-13
+6,Senior Statistical Programmer,Statistical Programming,DataNimbus,Tech,Hyderabad,Hybrid,5,5+ yrs,3,13.7,2025-07-19
+7,Biostatistician,Biostatistics,CareBridge Health,Healthcare,Chennai,Onsite,0,0-1 yrs,1,8.1,2025-09-07
+8,ML Engineer,Data Science / AI,ClinEdge Research,CRO,Delhi,Hybrid,8,5+ yrs,3,29.2,2025-09-06
+9,Business Analyst,Data Analytics,Aster Care Network,Healthcare,Mumbai,Hybrid,5,5+ yrs,3,13.6,2025-07-24
+10,Business Analyst,Data Analytics,Aster Care Network,Healthcare,Delhi,Hybrid,1,0-1 yrs,1,8.0,2025-09-03
+11,ML Engineer,Data Science / AI,CareBridge Health,Healthcare,Mumbai,Onsite,1,0-1 yrs,1,11.5,2025-09-06
+12,Biostatistician,Biostatistics,InsightForge Analytics,Tech,Chennai,Onsite,0,0-1 yrs,1,9.5,2025-10-01
+13,Data Scientist,Data Science / AI,DataNimbus,Tech,Chennai,Onsite,1,0-1 yrs,1,13.4,2025-10-30
+14,GenAI Engineer,Data Science / AI,ClinEdge Research,CRO,Bengaluru,Onsite,4,2-4 yrs,2,19.8,2025-11-10
+15,Clinical SAS Programmer,Statistical Programming,ClinEdge Research,CRO,Pune,Onsite,3,2-4 yrs,2,11.7,2025-07-18
+16,Healthcare Data Analyst,Data Analytics,DataNimbus,Tech,Mumbai,Remote,3,2-4 yrs,2,11.1,2025-10-30
+17,Clinical SAS Programmer,Statistical Programming,Aster Care Network,Healthcare,Delhi,Hybrid,5,5+ yrs,3,15.1,2025-07-26
+18,Biostatistician,Biostatistics,ClinEdge Research,CRO,Pune,Hybrid,3,2-4 yrs,2,14.4,2025-09-10
+19,Business Analyst,Data Analytics,Novara Pharma,Pharma,Hyderabad,Onsite,1,0-1 yrs,1,9.1,2025-11-02
+20,Senior Statistical Programmer,Statistical Programming,TrialWorks CRO,CRO,Mumbai,Hybrid,8,5+ yrs,3,19.5,2025-11-02
+21,GenAI Engineer,Data Science / AI,InsightForge Analytics,Tech,Pune,Hybrid,0,0-1 yrs,1,9.2,2025-11-06
+22,Business Analyst,Data Analytics,ClinEdge Research,CRO,Delhi,Onsite,6,5+ yrs,3,14.0,2025-07-11
+23,Business Analyst,Data Analytics,CareBridge Health,Healthcare,Bengaluru,Onsite,4,2-4 yrs,2,11.6,2025-10-10
+24,Data Scientist,Data Science / AI,Novara Pharma,Pharma,Mumbai,Onsite,8,5+ yrs,3,30.2,2025-11-15
+25,Data Scientist,Data Science / AI,ClinEdge Research,CRO,Mumbai,Hybrid,5,5+ yrs,3,20.6,2025-09-16
+26,Statistical Programmer,Statistical Programming,InsightForge Analytics,Tech,Pune,Hybrid,2,2-4 yrs,2,10.7,2025-08-22
+27,Healthcare Data Analyst,Data Analytics,Novara Pharma,Pharma,Pune,Remote,0,0-1 yrs,1,5.4,2025-08-11
+28,GenAI Engineer,Data Science / AI,Medisphere CRO,CRO,Bengaluru,Onsite,0,0-1 yrs,1,10.7,2025-08-02
+29,Data Scientist,Data Science / AI,CareBridge Health,Healthcare,Pune,Onsite,3,2-4 yrs,2,18.5,2025-10-13
+30,Senior Statistical Programmer,Statistical Programming,Aster Care Network,Healthcare,Bengaluru,Onsite,5,5+ yrs,3,15.4,2025-07-10
+31,Data Scientist,Data Science / AI,ClinEdge Research,CRO,Ahmedabad,Onsite,0,0-1 yrs,1,10.2,2025-07-18
+32,Data Analyst,Data Analytics,Helix Biosciences,Pharma,Chennai,Onsite,4,2-4 yrs,2,12.3,2025-07-28
+33,Data Scientist,Data Science / AI,Aster Care Network,Healthcare,Pune,Onsite,3,2-4 yrs,2,17.2,2025-11-15
+34,ML Engineer,Data Science / AI,Veritas Health AI,Tech,Delhi,Remote,5,5+ yrs,3,21.8,2025-11-07
+35,Statistical Programmer,Statistical Programming,ClinEdge Research,CRO,Bengaluru,Hybrid,6,5+ yrs,3,17.5,2025-08-14
+36,Senior Statistical Programmer,Statistical Programming,Veritas Health AI,Tech,Chennai,Onsite,5,5+ yrs,3,15.2,2025-10-30
+37,Business Analyst,Data Analytics,CareBridge Health,Healthcare,Pune,Hybrid,1,0-1 yrs,1,8.8,2025-08-27
+38,Senior Statistical Programmer,Statistical Programming,Veritas Health AI,Tech,Ahmedabad,Hybrid,5,5+ yrs,3,16.5,2025-10-07
+39,Data Scientist,Data Science / AI,Aster Care Network,Healthcare,Delhi,Hybrid,3,2-4 yrs,2,17.7,2025-07-13
+40,Business Analyst,Data Analytics,Veritas Health AI,Tech,Bengaluru,Hybrid,5,5+ yrs,3,15.6,2025-11-07
+41,GenAI Engineer,Data Science / AI,TrialWorks CRO,CRO,Bengaluru,Onsite,8,5+ yrs,3,29.4,2025-09-12
+42,Data Scientist,Data Science / AI,Medisphere CRO,CRO,Hyderabad,Hybrid,2,2-4 yrs,2,15.1,2025-07-17
+43,Senior Statistical Programmer,Statistical Programming,Aster Care Network,Healthcare,Chennai,Onsite,5,5+ yrs,3,17.7,2025-07-02
+44,Business Analyst,Data Analytics,Veritas Health AI,Tech,Ahmedabad,Hybrid,3,2-4 yrs,2,9.7,2025-10-08
+45,Data Analyst,Data Analytics,Veritas Health AI,Tech,Bengaluru,Hybrid,0,0-1 yrs,1,6.8,2025-07-22
+46,Biostatistician,Biostatistics,DataNimbus,Tech,Delhi,Onsite,5,5+ yrs,3,19.8,2025-10-16
+47,Healthcare Data Analyst,Data Analytics,ClinEdge Research,CRO,Mumbai,Hybrid,1,0-1 yrs,1,8.4,2025-09-02
+48,Senior Statistical Programmer,Statistical Programming,Helix Biosciences,Pharma,Chennai,Onsite,5,5+ yrs,3,14.6,2025-07-30
+49,Senior Statistical Programmer,Statistical Programming,Veritas Health AI,Tech,Ahmedabad,Onsite,6,5+ yrs,3,17.2,2025-09-01
+50,Data Analyst,Data Analytics,Veritas Health AI,Tech,Pune,Onsite,0,0-1 yrs,1,6.3,2025-11-07
+51,Senior Biostatistician,Biostatistics,DataNimbus,Tech,Ahmedabad,Remote,5,5+ yrs,3,19.9,2025-09-08
+52,Statistical Programmer,Statistical Programming,TrialWorks CRO,CRO,Mumbai,Hybrid,8,5+ yrs,3,18.6,2025-10-06
+53,Healthcare Data Analyst,Data Analytics,TrialWorks CRO,CRO,Delhi,Remote,5,5+ yrs,3,12.6,2025-07-03
+54,Biostatistician,Biostatistics,DataNimbus,Tech,Chennai,Onsite,8,5+ yrs,3,23.6,2025-10-12
+55,Senior Biostatistician,Biostatistics,Aster Care Network,Healthcare,Bengaluru,Onsite,5,5+ yrs,3,18.6,2025-08-29
+56,Clinical SAS Programmer,Statistical Programming,Medisphere CRO,CRO,Mumbai,Hybrid,3,2-4 yrs,2,11.6,2025-11-12
+57,Senior Biostatistician,Biostatistics,Novara Pharma,Pharma,Hyderabad,Hybrid,5,5+ yrs,3,19.8,2025-08-02
+58,Biostatistician,Biostatistics,Novara Pharma,Pharma,Mumbai,Remote,4,2-4 yrs,2,19.2,2025-10-11
+59,ML Engineer,Data Science / AI,Helix Biosciences,Pharma,Bengaluru,Hybrid,3,2-4 yrs,2,16.9,2025-08-27
+60,Data Analyst,Data Analytics,Veritas Health AI,Tech,Chennai,Onsite,1,0-1 yrs,1,7.2,2025-07-21
+61,Statistical Programmer,Statistical Programming,Aster Care Network,Healthcare,Bengaluru,Onsite,8,5+ yrs,3,21.4,2025-09-12
+62,GenAI Engineer,Data Science / AI,Veritas Health AI,Tech,Mumbai,Hybrid,3,2-4 yrs,2,17.3,2025-09-07
+63,GenAI Engineer,Data Science / AI,Veritas Health AI,Tech,Pune,Onsite,4,2-4 yrs,2,19.3,2025-10-12
+64,Healthcare Data Analyst,Data Analytics,CareBridge Health,Healthcare,Chennai,Hybrid,4,2-4 yrs,2,9.7,2025-07-06
+65,Healthcare Data Analyst,Data Analytics,Medisphere CRO,CRO,Bengaluru,Onsite,6,5+ yrs,3,14.8,2025-09-28
+66,Senior Biostatistician,Biostatistics,TrialWorks CRO,CRO,Ahmedabad,Hybrid,6,5+ yrs,3,23.5,2025-09-19
+67,Data Analyst,Data Analytics,InsightForge Analytics,Tech,Bengaluru,Onsite,8,5+ yrs,3,15.5,2025-11-05
+68,Senior Biostatistician,Biostatistics,Helix Biosciences,Pharma,Pune,Onsite,5,5+ yrs,3,22.2,2025-08-10
+69,Statistical Programmer,Statistical Programming,DataNimbus,Tech,Mumbai,Remote,1,0-1 yrs,1,8.2,2025-09-13
+70,Data Analyst,Data Analytics,Aster Care Network,Healthcare,Ahmedabad,Remote,3,2-4 yrs,2,11.2,2025-07-18
+71,Clinical SAS Programmer,Statistical Programming,TrialWorks CRO,CRO,Chennai,Hybrid,8,5+ yrs,3,22.5,2025-09-24
+72,Senior Biostatistician,Biostatistics,Novara Pharma,Pharma,Mumbai,Remote,5,5+ yrs,3,21.3,2025-10-07
+73,Business Analyst,Data Analytics,CareBridge Health,Healthcare,Hyderabad,Hybrid,1,0-1 yrs,1,7.9,2025-10-25
+74,Data Scientist,Data Science / AI,Helix Biosciences,Pharma,Ahmedabad,Hybrid,8,5+ yrs,3,30.8,2025-10-10
+75,Business Analyst,Data Analytics,Aster Care Network,Healthcare,Mumbai,Hybrid,5,5+ yrs,3,14.6,2025-11-16
+76,Healthcare Data Analyst,Data Analytics,ClinEdge Research,CRO,Pune,Hybrid,1,0-1 yrs,1,6.6,2025-07-26
+77,Biostatistician,Biostatistics,TrialWorks CRO,CRO,Chennai,Hybrid,5,5+ yrs,3,17.8,2025-08-16
+78,GenAI Engineer,Data Science / AI,ClinEdge Research,CRO,Delhi,Hybrid,8,5+ yrs,3,31.6,2025-09-04
+79,Data Analyst,Data Analytics,DataNimbus,Tech,Pune,Remote,5,5+ yrs,3,14.0,2025-09-03
+80,Clinical SAS Programmer,Statistical Programming,CareBridge Health,Healthcare,Chennai,Remote,4,2-4 yrs,2,14.9,2025-10-10
+81,Healthcare Data Analyst,Data Analytics,ClinEdge Research,CRO,Bengaluru,Onsite,5,5+ yrs,3,11.2,2025-08-05
+82,Data Scientist,Data Science / AI,Veritas Health AI,Tech,Ahmedabad,Onsite,5,5+ yrs,3,22.1,2025-10-15
+83,Healthcare Data Analyst,Data Analytics,InsightForge Analytics,Tech,Pune,Remote,4,2-4 yrs,2,11.8,2025-11-01
+84,Statistical Programmer,Statistical Programming,Aster Care Network,Healthcare,Ahmedabad,Onsite,5,5+ yrs,3,13.5,2025-08-01
+85,Healthcare Data Analyst,Data Analytics,Helix Biosciences,Pharma,Ahmedabad,Remote,3,2-4 yrs,2,10.7,2025-09-22
+86,Business Analyst,Data Analytics,TrialWorks CRO,CRO,Mumbai,Onsite,6,5+ yrs,3,11.4,2025-11-04
+87,Data Scientist,Data Science / AI,Aster Care Network,Healthcare,Ahmedabad,Hybrid,8,5+ yrs,3,29.1,2025-11-16
+88,Healthcare Data Analyst,Data Analytics,TrialWorks CRO,CRO,Chennai,Hybrid,0,0-1 yrs,1,5.7,2025-08-30
+89,GenAI Engineer,Data Science / AI,CareBridge Health,Healthcare,Delhi,Onsite,0,0-1 yrs,1,9.6,2025-10-25
+90,Data Analyst,Data Analytics,Novara Pharma,Pharma,Bengaluru,Hybrid,5,5+ yrs,3,11.0,2025-07-18
+91,GenAI Engineer,Data Science / AI,Novara Pharma,Pharma,Mumbai,Onsite,4,2-4 yrs,2,20.3,2025-09-03
+92,Statistical Programmer,Statistical Programming,Veritas Health AI,Tech,Hyderabad,Onsite,5,5+ yrs,3,12.9,2025-10-16
+93,Senior Biostatistician,Biostatistics,InsightForge Analytics,Tech,Pune,Hybrid,5,5+ yrs,3,18.4,2025-11-11
+94,ML Engineer,Data Science / AI,Aster Care Network,Healthcare,Mumbai,Onsite,1,0-1 yrs,1,14.0,2025-07-21
+95,Clinical SAS Programmer,Statistical Programming,Veritas Health AI,Tech,Hyderabad,Onsite,5,5+ yrs,3,15.3,2025-11-07
+96,Data Analyst,Data Analytics,Aster Care Network,Healthcare,Mumbai,Hybrid,5,5+ yrs,3,13.8,2025-09-19
+97,Healthcare Data Analyst,Data Analytics,Helix Biosciences,Pharma,Chennai,Onsite,1,0-1 yrs,1,6.8,2025-10-04
+98,Business Analyst,Data Analytics,Helix Biosciences,Pharma,Chennai,Hybrid,6,5+ yrs,3,14.2,2025-07-14
+99,Data Analyst,Data Analytics,DataNimbus,Tech,Chennai,Hybrid,3,2-4 yrs,2,10.6,2025-07-30
+100,GenAI Engineer,Data Science / AI,TrialWorks CRO,CRO,Chennai,Onsite,0,0-1 yrs,1,11.1,2025-09-25
+101,Data Analyst,Data Analytics,Medisphere CRO,CRO,Delhi,Onsite,0,0-1 yrs,1,6.6,2025-10-25
+102,Biostatistician,Biostatistics,Novara Pharma,Pharma,Bengaluru,Hybrid,2,2-4 yrs,2,13.2,2025-09-08
+103,Clinical SAS Programmer,Statistical Programming,Helix Biosciences,Pharma,Chennai,Hybrid,5,5+ yrs,3,14.6,2025-11-02
+104,Statistical Programmer,Statistical Programming,TrialWorks CRO,CRO,Delhi,Onsite,3,2-4 yrs,2,13.7,2025-07-31
+105,Biostatistician,Biostatistics,Aster Care Network,Healthcare,Pune,Remote,3,2-4 yrs,2,16.5,2025-07-19
+106,GenAI Engineer,Data Science / AI,Aster Care Network,Healthcare,Bengaluru,Onsite,6,5+ yrs,3,25.5,2025-07-06
+107,Statistical Programmer,Statistical Programming,ClinEdge Research,CRO,Pune,Onsite,6,5+ yrs,3,17.6,2025-09-18
+108,Data Analyst,Data Analytics,InsightForge Analytics,Tech,Bengaluru,Hybrid,3,2-4 yrs,2,10.7,2025-08-07
+109,Clinical SAS Programmer,Statistical Programming,Medisphere CRO,CRO,Pune,Hybrid,1,0-1 yrs,1,9.7,2025-10-23
+110,Business Analyst,Data Analytics,TrialWorks CRO,CRO,Pune,Onsite,4,2-4 yrs,2,11.5,2025-10-27
+111,Data Analyst,Data Analytics,Veritas Health AI,Tech,Pune,Hybrid,6,5+ yrs,3,14.3,2025-07-11
+112,Healthcare Data Analyst,Data Analytics,Helix Biosciences,Pharma,Bengaluru,Remote,2,2-4 yrs,2,9.1,2025-11-12
+113,Senior Biostatistician,Biostatistics,Veritas Health AI,Tech,Pune,Onsite,5,5+ yrs,3,21.4,2025-07-25
+114,Data Analyst,Data Analytics,CareBridge Health,Healthcare,Ahmedabad,Onsite,4,2-4 yrs,2,13.5,2025-07-22
+115,Clinical SAS Programmer,Statistical Programming,InsightForge Analytics,Tech,Ahmedabad,Onsite,1,0-1 yrs,1,9.0,2025-10-01
+116,Data Analyst,Data Analytics,Medisphere CRO,CRO,Ahmedabad,Onsite,2,2-4 yrs,2,9.6,2025-11-16
+117,Business Analyst,Data Analytics,Aster Care Network,Healthcare,Hyderabad,Hybrid,2,2-4 yrs,2,9.7,2025-08-12
+118,Business Analyst,Data Analytics,DataNimbus,Tech,Chennai,Remote,3,2-4 yrs,2,9.9,2025-10-29
+119,ML Engineer,Data Science / AI,TrialWorks CRO,CRO,Chennai,Onsite,6,5+ yrs,3,24.1,2025-08-21
+120,GenAI Engineer,Data Science / AI,InsightForge Analytics,Tech,Mumbai,Onsite,1,0-1 yrs,1,13.3,2025-11-09
+121,ML Engineer,Data Science / AI,Novara Pharma,Pharma,Pune,Onsite,6,5+ yrs,3,21.2,2025-07-21
+122,GenAI Engineer,Data Science / AI,CareBridge Health,Healthcare,Bengaluru,Remote,2,2-4 yrs,2,13.6,2025-08-05
+123,Statistical Programmer,Statistical Programming,InsightForge Analytics,Tech,Ahmedabad,Onsite,6,5+ yrs,3,14.6,2025-07-13
+124,Data Analyst,Data Analytics,Helix Biosciences,Pharma,Pune,Hybrid,8,5+ yrs,3,16.0,2025-08-31
+125,Data Analyst,Data Analytics,Veritas Health AI,Tech,Hyderabad,Hybrid,6,5+ yrs,3,13.6,2025-10-01
+126,Data Scientist,Data Science / AI,Aster Care Network,Healthcare,Mumbai,Hybrid,5,5+ yrs,3,19.1,2025-09-27
+127,Clinical SAS Programmer,Statistical Programming,CareBridge Health,Healthcare,Delhi,Remote,2,2-4 yrs,2,11.8,2025-10-31
+128,ML Engineer,Data Science / AI,Novara Pharma,Pharma,Hyderabad,Remote,4,2-4 yrs,2,19.2,2025-09-19
+129,Clinical SAS Programmer,Statistical Programming,ClinEdge Research,CRO,Hyderabad,Remote,4,2-4 yrs,2,14.3,2025-09-23
+130,Healthcare Data Analyst,Data Analytics,CareBridge Health,Healthcare,Pune,Remote,2,2-4 yrs,2,9.1,2025-11-10
+131,Biostatistician,Biostatistics,InsightForge Analytics,Tech,Hyderabad,Hybrid,4,2-4 yrs,2,15.5,2025-09-17
+132,Senior Statistical Programmer,Statistical Programming,Veritas Health AI,Tech,Mumbai,Remote,6,5+ yrs,3,17.5,2025-07-20
+133,GenAI Engineer,Data Science / AI,DataNimbus,Tech,Delhi,Hybrid,0,0-1 yrs,1,9.7,2025-10-01
+134,Senior Biostatistician,Biostatistics,CareBridge Health,Healthcare,Pune,Hybrid,8,5+ yrs,3,27.8,2025-10-10
+135,Healthcare Data Analyst,Data Analytics,InsightForge Analytics,Tech,Hyderabad,Hybrid,6,5+ yrs,3,14.8,2025-10-23
+136,Statistical Programmer,Statistical Programming,Helix Biosciences,Pharma,Bengaluru,Remote,8,5+ yrs,3,18.8,2025-09-20
+137,GenAI Engineer,Data Science / AI,Medisphere CRO,CRO,Bengaluru,Onsite,5,5+ yrs,3,20.9,2025-08-05
+138,Healthcare Data Analyst,Data Analytics,DataNimbus,Tech,Bengaluru,Onsite,2,2-4 yrs,2,8.0,2025-10-31
+139,Healthcare Data Analyst,Data Analytics,DataNimbus,Tech,Ahmedabad,Hybrid,5,5+ yrs,3,12.8,2025-08-16
+140,Statistical Programmer,Statistical Programming,InsightForge Analytics,Tech,Mumbai,Remote,2,2-4 yrs,2,9.4,2025-08-27
+141,Business Analyst,Data Analytics,TrialWorks CRO,CRO,Chennai,Onsite,2,2-4 yrs,2,9.6,2025-08-13
+142,Business Analyst,Data Analytics,CareBridge Health,Healthcare,Delhi,Onsite,0,0-1 yrs,1,5.1,2025-09-06
+143,Clinical SAS Programmer,Statistical Programming,InsightForge Analytics,Tech,Mumbai,Onsite,4,2-4 yrs,2,13.8,2025-10-12
+144,Senior Biostatistician,Biostatistics,DataNimbus,Tech,Chennai,Remote,5,5+ yrs,3,17.6,2025-09-20
+145,Healthcare Data Analyst,Data Analytics,ClinEdge Research,CRO,Mumbai,Onsite,8,5+ yrs,3,14.8,2025-07-13
+146,Data Scientist,Data Science / AI,CareBridge Health,Healthcare,Hyderabad,Remote,5,5+ yrs,3,19.2,2025-10-28
+147,Data Analyst,Data Analytics,ClinEdge Research,CRO,Mumbai,Hybrid,5,5+ yrs,3,10.9,2025-10-29
+148,GenAI Engineer,Data Science / AI,CareBridge Health,Healthcare,Hyderabad,Hybrid,6,5+ yrs,3,23.1,2025-08-19
+149,Business Analyst,Data Analytics,TrialWorks CRO,CRO,Chennai,Onsite,1,0-1 yrs,1,6.3,2025-09-25
+150,Statistical Programmer,Statistical Programming,Medisphere CRO,CRO,Bengaluru,Onsite,5,5+ yrs,3,16.8,2025-11-09
+151,Clinical SAS Programmer,Statistical Programming,TrialWorks CRO,CRO,Hyderabad,Hybrid,5,5+ yrs,3,15.6,2025-09-15
+152,Business Analyst,Data Analytics,Novara Pharma,Pharma,Mumbai,Remote,8,5+ yrs,3,16.1,2025-08-28
+153,Business Analyst,Data Analytics,Veritas Health AI,Tech,Bengaluru,Onsite,6,5+ yrs,3,13.5,2025-07-29
+154,Senior Biostatistician,Biostatistics,ClinEdge Research,CRO,Bengaluru,Hybrid,6,5+ yrs,3,21.8,2025-07-16
+155,ML Engineer,Data Science / AI,InsightForge Analytics,Tech,Mumbai,Remote,6,5+ yrs,3,22.0,2025-09-26
+156,Senior Statistical Programmer,Statistical Programming,ClinEdge Research,CRO,Bengaluru,Hybrid,5,5+ yrs,3,17.2,2025-11-03
+157,Clinical SAS Programmer,Statistical Programming,InsightForge Analytics,Tech,Bengaluru,Onsite,6,5+ yrs,3,18.7,2025-08-07
+158,GenAI Engineer,Data Science / AI,TrialWorks CRO,CRO,Mumbai,Onsite,8,5+ yrs,3,27.3,2025-09-08
+159,Clinical SAS Programmer,Statistical Programming,ClinEdge Research,CRO,Mumbai,Hybrid,3,2-4 yrs,2,11.0,2025-07-26
+160,Senior Biostatistician,Biostatistics,DataNimbus,Tech,Chennai,Onsite,5,5+ yrs,3,20.1,2025-07-16
+161,Data Analyst,Data Analytics,Medisphere CRO,CRO,Pune,Remote,6,5+ yrs,3,14.8,2025-10-10
+162,Clinical SAS Programmer,Statistical Programming,Helix Biosciences,Pharma,Mumbai,Hybrid,5,5+ yrs,3,16.1,2025-11-04
+163,ML Engineer,Data Science / AI,Medisphere CRO,CRO,Chennai,Onsite,8,5+ yrs,3,30.9,2025-09-25
+164,ML Engineer,Data Science / AI,Aster Care Network,Healthcare,Hyderabad,Onsite,5,5+ yrs,3,20.1,2025-08-05
+165,Senior Statistical Programmer,Statistical Programming,CareBridge Health,Healthcare,Pune,Onsite,5,5+ yrs,3,16.0,2025-10-01
+166,Data Analyst,Data Analytics,Aster Care Network,Healthcare,Hyderabad,Remote,4,2-4 yrs,2,12.6,2025-10-03
+167,Clinical SAS Programmer,Statistical Programming,Veritas Health AI,Tech,Ahmedabad,Hybrid,5,5+ yrs,3,15.3,2025-11-15
+168,Data Analyst,Data Analytics,InsightForge Analytics,Tech,Chennai,Remote,8,5+ yrs,3,16.6,2025-07-29
+169,Data Analyst,Data Analytics,CareBridge Health,Healthcare,Hyderabad,Hybrid,8,5+ yrs,3,14.0,2025-07-24
+170,Business Analyst,Data Analytics,DataNimbus,Tech,Hyderabad,Remote,4,2-4 yrs,2,12.0,2025-08-25
+171,Biostatistician,Biostatistics,InsightForge Analytics,Tech,Ahmedabad,Remote,0,0-1 yrs,1,8.2,2025-07-09
+172,Business Analyst,Data Analytics,Aster Care Network,Healthcare,Pune,Remote,5,5+ yrs,3,14.2,2025-10-05
+173,Clinical SAS Programmer,Statistical Programming,Aster Care Network,Healthcare,Chennai,Onsite,2,2-4 yrs,2,10.2,2025-07-06
+174,Biostatistician,Biostatistics,ClinEdge Research,CRO,Chennai,Remote,8,5+ yrs,3,23.6,2025-07-29
+175,Data Scientist,Data Science / AI,ClinEdge Research,CRO,Hyderabad,Hybrid,3,2-4 yrs,2,16.2,2025-07-13
+176,Statistical Programmer,Statistical Programming,Novara Pharma,Pharma,Delhi,Remote,2,2-4 yrs,2,10.1,2025-09-20
+177,Healthcare Data Analyst,Data Analytics,TrialWorks CRO,CRO,Ahmedabad,Remote,4,2-4 yrs,2,11.9,2025-08-14
+178,Business Analyst,Data Analytics,Aster Care Network,Healthcare,Ahmedabad,Hybrid,6,5+ yrs,3,12.6,2025-10-30
+179,Healthcare Data Analyst,Data Analytics,Novara Pharma,Pharma,Hyderabad,Onsite,6,5+ yrs,3,16.3,2025-09-01
+180,Data Scientist,Data Science / AI,InsightForge Analytics,Tech,Ahmedabad,Hybrid,3,2-4 yrs,2,15.5,2025-07-11
+181,GenAI Engineer,Data Science / AI,InsightForge Analytics,Tech,Delhi,Onsite,3,2-4 yrs,2,18.4,2025-07-04
+182,ML Engineer,Data Science / AI,ClinEdge Research,CRO,Bengaluru,Onsite,3,2-4 yrs,2,16.3,2025-09-11
+183,Healthcare Data Analyst,Data Analytics,DataNimbus,Tech,Hyderabad,Hybrid,1,0-1 yrs,1,8.7,2025-09-20
+184,Statistical Programmer,Statistical Programming,Medisphere CRO,CRO,Mumbai,Hybrid,0,0-1 yrs,1,8.8,2025-10-15
+185,Biostatistician,Biostatistics,DataNimbus,Tech,Mumbai,Remote,5,5+ yrs,3,19.3,2025-11-03
+186,Healthcare Data Analyst,Data Analytics,Medisphere CRO,CRO,Mumbai,Onsite,0,0-1 yrs,1,7.5,2025-07-13
+187,Data Scientist,Data Science / AI,Helix Biosciences,Pharma,Pune,Onsite,2,2-4 yrs,2,14.0,2025-11-01
+188,Clinical SAS Programmer,Statistical Programming,TrialWorks CRO,CRO,Chennai,Hybrid,4,2-4 yrs,2,13.3,2025-08-15
+189,Statistical Programmer,Statistical Programming,Veritas Health AI,Tech,Bengaluru,Onsite,4,2-4 yrs,2,14.2,2025-10-04
+190,Data Analyst,Data Analytics,Novara Pharma,Pharma,Ahmedabad,Hybrid,1,0-1 yrs,1,7.4,2025-07-03
+191,Senior Biostatistician,Biostatistics,Veritas Health AI,Tech,Chennai,Onsite,5,5+ yrs,3,22.7,2025-10-30
+192,Data Analyst,Data Analytics,Medisphere CRO,CRO,Mumbai,Onsite,5,5+ yrs,3,10.5,2025-10-10
+193,Business Analyst,Data Analytics,Aster Care Network,Healthcare,Mumbai,Hybrid,5,5+ yrs,3,13.3,2025-07-21
+194,ML Engineer,Data Science / AI,Veritas Health AI,Tech,Hyderabad,Hybrid,6,5+ yrs,3,27.0,2025-10-24
+195,Clinical SAS Programmer,Statistical Programming,Aster Care Network,Healthcare,Mumbai,Onsite,1,0-1 yrs,1,8.7,2025-07-19
+196,Biostatistician,Biostatistics,Aster Care Network,Healthcare,Pune,Remote,5,5+ yrs,3,17.6,2025-10-22
+197,Senior Statistical Programmer,Statistical Programming,InsightForge Analytics,Tech,Ahmedabad,Hybrid,6,5+ yrs,3,14.0,2025-09-22
+198,Clinical SAS Programmer,Statistical Programming,ClinEdge Research,CRO,Bengaluru,Onsite,2,2-4 yrs,2,10.0,2025-09-07
+199,Senior Biostatistician,Biostatistics,Helix Biosciences,Pharma,Hyderabad,Hybrid,5,5+ yrs,3,17.5,2025-08-20
+200,Senior Biostatistician,Biostatistics,CareBridge Health,Healthcare,Hyderabad,Remote,8,5+ yrs,3,25.1,2025-08-04
