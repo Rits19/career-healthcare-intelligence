@@ -1,0 +1,201 @@
+job_id,title,role_family,company,city,match_pct,matched,missing
+1,Data Analyst,Data Analytics,TrialWorks CRO,Pune,100.0,Power BI; Regression; SQL,
+10,Business Analyst,Data Analytics,Aster Care Network,Delhi,100.0,Power BI; Python; SQL,
+108,Data Analyst,Data Analytics,InsightForge Analytics,Bengaluru,100.0,Power BI; Python; Regression; SQL,
+116,Data Analyst,Data Analytics,Medisphere CRO,Ahmedabad,100.0,Power BI; SQL,
+118,Business Analyst,Data Analytics,DataNimbus,Chennai,100.0,Power BI; Regression; SQL,
+125,Data Analyst,Data Analytics,Veritas Health AI,Hyderabad,100.0,Power BI; Python; SQL,
+135,Healthcare Data Analyst,Data Analytics,InsightForge Analytics,Hyderabad,100.0,Hypothesis Testing; Power BI; Regression; SQL,
+139,Healthcare Data Analyst,Data Analytics,DataNimbus,Ahmedabad,100.0,Hypothesis Testing; Power BI; Regression; SQL,
+142,Business Analyst,Data Analytics,CareBridge Health,Delhi,100.0,Hypothesis Testing; Power BI; Regression; SQL,
+152,Business Analyst,Data Analytics,Novara Pharma,Mumbai,100.0,Power BI; Regression; SQL,
+170,Business Analyst,Data Analytics,DataNimbus,Hyderabad,100.0,Power BI; Python; SQL,
+174,Biostatistician,Biostatistics,ClinEdge Research,Chennai,100.0,Python; Regression,
+186,Healthcare Data Analyst,Data Analytics,Medisphere CRO,Mumbai,100.0,Power BI; Regression; SQL,
+192,Data Analyst,Data Analytics,Medisphere CRO,Mumbai,100.0,Hypothesis Testing; Power BI; SQL,
+22,Business Analyst,Data Analytics,ClinEdge Research,Delhi,100.0,Power BI; Regression; SQL,
+24,Data Scientist,Data Science / AI,Novara Pharma,Mumbai,100.0,Machine Learning; Python; Regression; SQL,
+44,Business Analyst,Data Analytics,Veritas Health AI,Ahmedabad,100.0,Hypothesis Testing; Power BI; Python; Regression; SQL,
+47,Healthcare Data Analyst,Data Analytics,ClinEdge Research,Mumbai,100.0,Power BI; Python; SQL,
+53,Healthcare Data Analyst,Data Analytics,TrialWorks CRO,Delhi,100.0,Power BI; Python; Regression; SQL,
+74,Data Scientist,Data Science / AI,Helix Biosciences,Ahmedabad,100.0,Machine Learning; Python; SQL,
+75,Business Analyst,Data Analytics,Aster Care Network,Mumbai,100.0,Power BI; Python; SQL,
+81,Healthcare Data Analyst,Data Analytics,ClinEdge Research,Bengaluru,100.0,Power BI; Python; SQL,
+85,Healthcare Data Analyst,Data Analytics,Helix Biosciences,Ahmedabad,100.0,Power BI; Python; SQL,
+86,Business Analyst,Data Analytics,TrialWorks CRO,Mumbai,100.0,Power BI; Python; SQL,
+9,Business Analyst,Data Analytics,Aster Care Network,Mumbai,100.0,Power BI; Python; SQL,
+97,Healthcare Data Analyst,Data Analytics,Helix Biosciences,Chennai,100.0,Hypothesis Testing; Power BI; Python; SQL,
+111,Data Analyst,Data Analytics,Veritas Health AI,Pune,83.3,Hypothesis Testing; Power BI; Python; Regression; SQL,Tableau
+172,Business Analyst,Data Analytics,Aster Care Network,Pune,83.3,Hypothesis Testing; Power BI; Python; Regression; SQL,Tableau
+19,Business Analyst,Data Analytics,Novara Pharma,Hyderabad,83.3,Hypothesis Testing; Power BI; Python; Regression; SQL,Tableau
+32,Data Analyst,Data Analytics,Helix Biosciences,Chennai,83.3,Hypothesis Testing; Power BI; Python; Regression; SQL,Tableau
+40,Business Analyst,Data Analytics,Veritas Health AI,Bengaluru,83.3,Hypothesis Testing; Power BI; Python; Regression; SQL,Tableau
+45,Data Analyst,Data Analytics,Veritas Health AI,Bengaluru,83.3,Hypothesis Testing; Power BI; Python; Regression; SQL,Tableau
+79,Data Analyst,Data Analytics,DataNimbus,Pune,83.3,Hypothesis Testing; Power BI; Python; Regression; SQL,Tableau
+101,Data Analyst,Data Analytics,Medisphere CRO,Delhi,80.0,Hypothesis Testing; Power BI; Regression; SQL,Tableau
+110,Business Analyst,Data Analytics,TrialWorks CRO,Pune,80.0,Power BI; Python; Regression; SQL,Tableau
+114,Data Analyst,Data Analytics,CareBridge Health,Ahmedabad,80.0,Hypothesis Testing; Power BI; Regression; SQL,Tableau
+117,Business Analyst,Data Analytics,Aster Care Network,Hyderabad,80.0,Power BI; Python; Regression; SQL,Tableau
+128,ML Engineer,Data Science / AI,Novara Pharma,Hyderabad,80.0,Machine Learning; Python; Regression; SQL,Streamlit
+130,Healthcare Data Analyst,Data Analytics,CareBridge Health,Pune,80.0,Hypothesis Testing; Power BI; Python; SQL,Tableau
+134,Senior Biostatistician,Biostatistics,CareBridge Health,Pune,80.0,Hypothesis Testing; Python; R; Regression,Survival Analysis
+138,Healthcare Data Analyst,Data Analytics,DataNimbus,Bengaluru,80.0,Power BI; Python; Regression; SQL,Tableau
+147,Data Analyst,Data Analytics,ClinEdge Research,Mumbai,80.0,Power BI; Python; Regression; SQL,Tableau
+149,Business Analyst,Data Analytics,TrialWorks CRO,Chennai,80.0,Power BI; Python; Regression; SQL,Tableau
+161,Data Analyst,Data Analytics,Medisphere CRO,Pune,80.0,Power BI; Python; Regression; SQL,Tableau
+169,Data Analyst,Data Analytics,CareBridge Health,Hyderabad,80.0,Power BI; Python; Regression; SQL,Tableau
+177,Healthcare Data Analyst,Data Analytics,TrialWorks CRO,Ahmedabad,80.0,Power BI; Python; Regression; SQL,Tableau
+179,Healthcare Data Analyst,Data Analytics,Novara Pharma,Hyderabad,80.0,Power BI; Python; Regression; SQL,Tableau
+193,Business Analyst,Data Analytics,Aster Care Network,Mumbai,80.0,Power BI; Python; Regression; SQL,Tableau
+27,Healthcare Data Analyst,Data Analytics,Novara Pharma,Pune,80.0,Power BI; Python; Regression; SQL,Tableau
+31,Data Scientist,Data Science / AI,ClinEdge Research,Ahmedabad,80.0,Machine Learning; Python; Regression; SQL,Streamlit
+41,GenAI Engineer,Data Science / AI,TrialWorks CRO,Bengaluru,80.0,Machine Learning; Python; Regression; SQL,LLMs
+64,Healthcare Data Analyst,Data Analytics,CareBridge Health,Chennai,80.0,Power BI; Python; Regression; SQL,Tableau
+65,Healthcare Data Analyst,Data Analytics,Medisphere CRO,Bengaluru,80.0,Power BI; Python; Regression; SQL,Tableau
+67,Data Analyst,Data Analytics,InsightForge Analytics,Bengaluru,80.0,Power BI; Python; Regression; SQL,Tableau
+70,Data Analyst,Data Analytics,Aster Care Network,Ahmedabad,80.0,Hypothesis Testing; Power BI; Regression; SQL,Tableau
+76,Healthcare Data Analyst,Data Analytics,ClinEdge Research,Pune,80.0,Power BI; Python; Regression; SQL,Tableau
+88,Healthcare Data Analyst,Data Analytics,TrialWorks CRO,Chennai,80.0,Hypothesis Testing; Power BI; Python; SQL,Tableau
+96,Data Analyst,Data Analytics,Aster Care Network,Mumbai,80.0,Power BI; Python; Regression; SQL,Tableau
+98,Business Analyst,Data Analytics,Helix Biosciences,Chennai,80.0,Hypothesis Testing; Power BI; Python; SQL,Tableau
+99,Data Analyst,Data Analytics,DataNimbus,Chennai,80.0,Power BI; Python; Regression; SQL,Tableau
+112,Healthcare Data Analyst,Data Analytics,Helix Biosciences,Bengaluru,75.0,Hypothesis Testing; Power BI; SQL,Tableau
+124,Data Analyst,Data Analytics,Helix Biosciences,Pune,75.0,Hypothesis Testing; Power BI; SQL,Tableau
+126,Data Scientist,Data Science / AI,Aster Care Network,Mumbai,75.0,Machine Learning; Python; SQL,NLP
+144,Senior Biostatistician,Biostatistics,DataNimbus,Chennai,75.0,Python; R; Regression,SAS
+145,Healthcare Data Analyst,Data Analytics,ClinEdge Research,Mumbai,75.0,Power BI; Regression; SQL,Tableau
+153,Business Analyst,Data Analytics,Veritas Health AI,Bengaluru,75.0,Power BI; Python; SQL,Tableau
+16,Healthcare Data Analyst,Data Analytics,DataNimbus,Mumbai,75.0,Power BI; Regression; SQL,Tableau
+166,Data Analyst,Data Analytics,Aster Care Network,Hyderabad,75.0,Power BI; Python; SQL,Tableau
+178,Business Analyst,Data Analytics,Aster Care Network,Ahmedabad,75.0,Power BI; Regression; SQL,Tableau
+183,Healthcare Data Analyst,Data Analytics,DataNimbus,Hyderabad,75.0,Hypothesis Testing; Power BI; SQL,Tableau
+190,Data Analyst,Data Analytics,Novara Pharma,Ahmedabad,75.0,Power BI; Python; SQL,Tableau
+23,Business Analyst,Data Analytics,CareBridge Health,Bengaluru,75.0,Hypothesis Testing; Power BI; SQL,Tableau
+28,GenAI Engineer,Data Science / AI,Medisphere CRO,Bengaluru,75.0,Machine Learning; Python; SQL,LLMs
+33,Data Scientist,Data Science / AI,Aster Care Network,Pune,75.0,Machine Learning; Python; SQL,Streamlit
+37,Business Analyst,Data Analytics,CareBridge Health,Pune,75.0,Power BI; Python; SQL,Tableau
+50,Data Analyst,Data Analytics,Veritas Health AI,Pune,75.0,Power BI; Python; SQL,Tableau
+60,Data Analyst,Data Analytics,Veritas Health AI,Chennai,75.0,Power BI; Python; SQL,Tableau
+72,Senior Biostatistician,Biostatistics,Novara Pharma,Mumbai,75.0,Python; R; Regression,Clinical Trials
+8,ML Engineer,Data Science / AI,ClinEdge Research,Delhi,75.0,Machine Learning; Python; SQL,LLMs
+82,Data Scientist,Data Science / AI,Veritas Health AI,Ahmedabad,75.0,Machine Learning; Python; Regression,LLMs
+83,Healthcare Data Analyst,Data Analytics,InsightForge Analytics,Pune,75.0,Power BI; Python; SQL,Tableau
+90,Data Analyst,Data Analytics,Novara Pharma,Bengaluru,75.0,Power BI; Python; SQL,Tableau
+14,GenAI Engineer,Data Science / AI,ClinEdge Research,Bengaluru,66.7,Machine Learning; Python; Regression; SQL,LLMs; NLP
+141,Business Analyst,Data Analytics,TrialWorks CRO,Chennai,66.7,Power BI; SQL,Tableau
+146,Data Scientist,Data Science / AI,CareBridge Health,Hyderabad,66.7,Machine Learning; Python; Regression; SQL,NLP; Streamlit
+148,GenAI Engineer,Data Science / AI,CareBridge Health,Hyderabad,66.7,Machine Learning; Python; Regression; SQL,LLMs; NLP
+168,Data Analyst,Data Analytics,InsightForge Analytics,Chennai,66.7,Power BI; SQL,Tableau
+171,Biostatistician,Biostatistics,InsightForge Analytics,Ahmedabad,66.7,Hypothesis Testing; Python; R; Regression,Clinical Trials; Survival Analysis
+180,Data Scientist,Data Science / AI,InsightForge Analytics,Ahmedabad,66.7,Machine Learning; Python,LLMs
+182,ML Engineer,Data Science / AI,ClinEdge Research,Bengaluru,66.7,Machine Learning; Python; Regression; SQL,LLMs; Streamlit
+187,Data Scientist,Data Science / AI,Helix Biosciences,Pune,66.7,Machine Learning; Python; Regression; SQL,LLMs; NLP
+194,ML Engineer,Data Science / AI,Veritas Health AI,Hyderabad,66.7,Machine Learning; Python; Regression; SQL,LLMs; Streamlit
+200,Senior Biostatistician,Biostatistics,CareBridge Health,Hyderabad,66.7,Hypothesis Testing; Python; R; Regression,Clinical Trials; Survival Analysis
+3,Data Scientist,Data Science / AI,Medisphere CRO,Hyderabad,66.7,Machine Learning; Python,NLP
+42,Data Scientist,Data Science / AI,Medisphere CRO,Hyderabad,66.7,Machine Learning; Python; Regression; SQL,LLMs; Streamlit
+5,Healthcare Data Analyst,Data Analytics,Veritas Health AI,Ahmedabad,66.7,Power BI; SQL,Tableau
+51,Senior Biostatistician,Biostatistics,DataNimbus,Ahmedabad,66.7,Hypothesis Testing; Python; R; Regression,SAS; Survival Analysis
+73,Business Analyst,Data Analytics,CareBridge Health,Hyderabad,66.7,Power BI; SQL,Tableau
+78,GenAI Engineer,Data Science / AI,ClinEdge Research,Delhi,66.7,Machine Learning; Python; Regression; SQL,LLMs; NLP
+89,GenAI Engineer,Data Science / AI,CareBridge Health,Delhi,66.7,Machine Learning; Python,LLMs
+93,Senior Biostatistician,Biostatistics,InsightForge Analytics,Pune,66.7,Hypothesis Testing; Python; R; Regression,Clinical Trials; Survival Analysis
+100,GenAI Engineer,Data Science / AI,TrialWorks CRO,Chennai,60.0,Machine Learning; Python; Regression,LLMs; NLP
+106,GenAI Engineer,Data Science / AI,Aster Care Network,Bengaluru,60.0,Machine Learning; Python; SQL,LLMs; Streamlit
+113,Senior Biostatistician,Biostatistics,Veritas Health AI,Pune,60.0,Python; R; Regression,SAS; Survival Analysis
+121,ML Engineer,Data Science / AI,Novara Pharma,Pune,60.0,Machine Learning; Python; Regression,LLMs; NLP
+163,ML Engineer,Data Science / AI,Medisphere CRO,Chennai,60.0,Machine Learning; Python; Regression,LLMs; NLP
+185,Biostatistician,Biostatistics,DataNimbus,Mumbai,60.0,Python; R; Regression,SAS; Survival Analysis
+191,Senior Biostatistician,Biostatistics,Veritas Health AI,Chennai,60.0,Python; R; Regression,Clinical Trials; SAS
+196,Biostatistician,Biostatistics,Aster Care Network,Pune,60.0,Python; R; Regression,Clinical Trials; Survival Analysis
+34,ML Engineer,Data Science / AI,Veritas Health AI,Delhi,60.0,Machine Learning; Python; SQL,LLMs; Streamlit
+46,Biostatistician,Biostatistics,DataNimbus,Delhi,60.0,Python; R; Regression,Clinical Trials; SAS
+62,GenAI Engineer,Data Science / AI,Veritas Health AI,Mumbai,60.0,Machine Learning; Python; Regression,LLMs; NLP
+63,GenAI Engineer,Data Science / AI,Veritas Health AI,Pune,60.0,Machine Learning; Python; Regression,LLMs; Streamlit
+91,GenAI Engineer,Data Science / AI,Novara Pharma,Mumbai,60.0,Machine Learning; Python; Regression,LLMs; NLP
+94,ML Engineer,Data Science / AI,Aster Care Network,Mumbai,60.0,Machine Learning; Python; Regression,LLMs; NLP
+102,Biostatistician,Biostatistics,Novara Pharma,Bengaluru,57.1,Hypothesis Testing; Python; R; Regression,Clinical Trials; SAS; Survival Analysis
+105,Biostatistician,Biostatistics,Aster Care Network,Pune,57.1,Hypothesis Testing; Python; R; Regression,Clinical Trials; SAS; Survival Analysis
+11,ML Engineer,Data Science / AI,CareBridge Health,Mumbai,57.1,Machine Learning; Python; Regression; SQL,LLMs; NLP; Streamlit
+119,ML Engineer,Data Science / AI,TrialWorks CRO,Chennai,57.1,Machine Learning; Python; Regression; SQL,LLMs; NLP; Streamlit
+122,GenAI Engineer,Data Science / AI,CareBridge Health,Bengaluru,57.1,Machine Learning; Python; Regression; SQL,LLMs; NLP; Streamlit
+13,Data Scientist,Data Science / AI,DataNimbus,Chennai,57.1,Machine Learning; Python; Regression; SQL,LLMs; NLP; Streamlit
+133,GenAI Engineer,Data Science / AI,DataNimbus,Delhi,57.1,Machine Learning; Python; Regression; SQL,LLMs; NLP; Streamlit
+155,ML Engineer,Data Science / AI,InsightForge Analytics,Mumbai,57.1,Machine Learning; Python; Regression; SQL,LLMs; NLP; Streamlit
+18,Biostatistician,Biostatistics,ClinEdge Research,Pune,57.1,Hypothesis Testing; Python; R; Regression,Clinical Trials; SAS; Survival Analysis
+21,GenAI Engineer,Data Science / AI,InsightForge Analytics,Pune,57.1,Machine Learning; Python; Regression; SQL,LLMs; NLP; Streamlit
+25,Data Scientist,Data Science / AI,ClinEdge Research,Mumbai,57.1,Machine Learning; Python; Regression; SQL,LLMs; NLP; Streamlit
+29,Data Scientist,Data Science / AI,CareBridge Health,Pune,57.1,Machine Learning; Python; Regression; SQL,LLMs; NLP; Streamlit
+39,Data Scientist,Data Science / AI,Aster Care Network,Delhi,57.1,Machine Learning; Python; Regression; SQL,LLMs; NLP; Streamlit
+58,Biostatistician,Biostatistics,Novara Pharma,Mumbai,57.1,Hypothesis Testing; Python; R; Regression,Clinical Trials; SAS; Survival Analysis
+59,ML Engineer,Data Science / AI,Helix Biosciences,Bengaluru,57.1,Machine Learning; Python; Regression; SQL,LLMs; NLP; Streamlit
+12,Biostatistician,Biostatistics,InsightForge Analytics,Chennai,50.0,R; Regression,SAS; Survival Analysis
+131,Biostatistician,Biostatistics,InsightForge Analytics,Hyderabad,50.0,Python; R; Regression,Clinical Trials; SAS; Survival Analysis
+158,GenAI Engineer,Data Science / AI,TrialWorks CRO,Mumbai,50.0,Machine Learning; Python,LLMs; NLP
+164,ML Engineer,Data Science / AI,Aster Care Network,Hyderabad,50.0,Machine Learning; Python; SQL,LLMs; NLP; Streamlit
+175,Data Scientist,Data Science / AI,ClinEdge Research,Hyderabad,50.0,Machine Learning; Python,NLP; Streamlit
+181,GenAI Engineer,Data Science / AI,InsightForge Analytics,Delhi,50.0,Machine Learning; Python,LLMs; NLP
+199,Senior Biostatistician,Biostatistics,Helix Biosciences,Hyderabad,50.0,Python; R; Regression,Clinical Trials; SAS; Survival Analysis
+54,Biostatistician,Biostatistics,DataNimbus,Chennai,50.0,Python; Regression,Clinical Trials; Survival Analysis
+57,Senior Biostatistician,Biostatistics,Novara Pharma,Hyderabad,50.0,Python; R; Regression,Clinical Trials; SAS; Survival Analysis
+66,Senior Biostatistician,Biostatistics,TrialWorks CRO,Ahmedabad,50.0,R; Regression,SAS; Survival Analysis
+68,Senior Biostatistician,Biostatistics,Helix Biosciences,Pune,50.0,R; Regression,SAS; Survival Analysis
+77,Biostatistician,Biostatistics,TrialWorks CRO,Chennai,50.0,R; Regression,Clinical Trials; SAS
+87,Data Scientist,Data Science / AI,Aster Care Network,Ahmedabad,50.0,Machine Learning; Python; Regression,LLMs; NLP; Streamlit
+120,GenAI Engineer,Data Science / AI,InsightForge Analytics,Mumbai,40.0,Machine Learning; Python,LLMs; NLP; Streamlit
+137,GenAI Engineer,Data Science / AI,Medisphere CRO,Bengaluru,40.0,Machine Learning; Python,LLMs; NLP; Streamlit
+107,Statistical Programmer,Statistical Programming,ClinEdge Research,Pune,33.3,R; SQL,CDISC ADaM; CDISC SDTM; SAS; TLF Generation
+160,Senior Biostatistician,Biostatistics,DataNimbus,Chennai,33.3,Regression,Clinical Trials; SAS
+176,Statistical Programmer,Statistical Programming,Novara Pharma,Delhi,33.3,R; SQL,CDISC ADaM; CDISC SDTM; SAS; TLF Generation
+26,Statistical Programmer,Statistical Programming,InsightForge Analytics,Pune,33.3,R; SQL,CDISC ADaM; CDISC SDTM; SAS; TLF Generation
+55,Senior Biostatistician,Biostatistics,Aster Care Network,Bengaluru,33.3,Regression,Clinical Trials; SAS
+61,Statistical Programmer,Statistical Programming,Aster Care Network,Bengaluru,33.3,R; SQL,CDISC ADaM; CDISC SDTM; SAS; TLF Generation
+7,Biostatistician,Biostatistics,CareBridge Health,Chennai,33.3,Regression,Clinical Trials; SAS
+103,Clinical SAS Programmer,Statistical Programming,Helix Biosciences,Chennai,28.6,R; SQL,CDISC ADaM; CDISC SDTM; Clinical Trials; SAS; TLF Generation
+115,Clinical SAS Programmer,Statistical Programming,InsightForge Analytics,Ahmedabad,28.6,R; SQL,CDISC ADaM; CDISC SDTM; Clinical Trials; SAS; TLF Generation
+132,Senior Statistical Programmer,Statistical Programming,Veritas Health AI,Mumbai,28.6,R; SQL,CDISC ADaM; CDISC SDTM; Regulatory Submissions; SAS; TLF Generation
+143,Clinical SAS Programmer,Statistical Programming,InsightForge Analytics,Mumbai,28.6,R; SQL,CDISC ADaM; CDISC SDTM; Regulatory Submissions; SAS; TLF Generation
+151,Clinical SAS Programmer,Statistical Programming,TrialWorks CRO,Hyderabad,28.6,R; SQL,CDISC ADaM; CDISC SDTM; Clinical Trials; SAS; TLF Generation
+157,Clinical SAS Programmer,Statistical Programming,InsightForge Analytics,Bengaluru,28.6,R; SQL,CDISC ADaM; CDISC SDTM; Clinical Trials; SAS; TLF Generation
+184,Statistical Programmer,Statistical Programming,Medisphere CRO,Mumbai,28.6,R; SQL,CDISC ADaM; CDISC SDTM; Clinical Trials; SAS; TLF Generation
+35,Statistical Programmer,Statistical Programming,ClinEdge Research,Bengaluru,28.6,R; SQL,CDISC ADaM; CDISC SDTM; Regulatory Submissions; SAS; TLF Generation
+56,Clinical SAS Programmer,Statistical Programming,Medisphere CRO,Mumbai,28.6,R; SQL,CDISC ADaM; CDISC SDTM; Clinical Trials; SAS; TLF Generation
+71,Clinical SAS Programmer,Statistical Programming,TrialWorks CRO,Chennai,28.6,R; SQL,CDISC ADaM; CDISC SDTM; Clinical Trials; SAS; TLF Generation
+80,Clinical SAS Programmer,Statistical Programming,CareBridge Health,Chennai,28.6,R; SQL,CDISC ADaM; CDISC SDTM; Regulatory Submissions; SAS; TLF Generation
+84,Statistical Programmer,Statistical Programming,Aster Care Network,Ahmedabad,28.6,R; SQL,CDISC ADaM; CDISC SDTM; Regulatory Submissions; SAS; TLF Generation
+154,Senior Biostatistician,Biostatistics,ClinEdge Research,Bengaluru,25.0,Regression,Clinical Trials; SAS; Survival Analysis
+189,Statistical Programmer,Statistical Programming,Veritas Health AI,Bengaluru,25.0,R; SQL,CDISC ADaM; CDISC SDTM; Clinical Trials; Regulatory Submissions; SAS; TLF Generation
+197,Senior Statistical Programmer,Statistical Programming,InsightForge Analytics,Ahmedabad,25.0,R; SQL,CDISC ADaM; CDISC SDTM; Clinical Trials; Regulatory Submissions; SAS; TLF Generation
+198,Clinical SAS Programmer,Statistical Programming,ClinEdge Research,Bengaluru,25.0,R; SQL,CDISC ADaM; CDISC SDTM; Clinical Trials; Regulatory Submissions; SAS; TLF Generation
+30,Senior Statistical Programmer,Statistical Programming,Aster Care Network,Bengaluru,25.0,R; SQL,CDISC ADaM; CDISC SDTM; Clinical Trials; Regulatory Submissions; SAS; TLF Generation
+38,Senior Statistical Programmer,Statistical Programming,Veritas Health AI,Ahmedabad,25.0,R; SQL,CDISC ADaM; CDISC SDTM; Clinical Trials; Regulatory Submissions; SAS; TLF Generation
+95,Clinical SAS Programmer,Statistical Programming,Veritas Health AI,Hyderabad,25.0,R; SQL,CDISC ADaM; CDISC SDTM; Clinical Trials; Regulatory Submissions; SAS; TLF Generation
+104,Statistical Programmer,Statistical Programming,TrialWorks CRO,Delhi,20.0,SQL,CDISC ADaM; CDISC SDTM; SAS; TLF Generation
+127,Clinical SAS Programmer,Statistical Programming,CareBridge Health,Delhi,20.0,R,CDISC ADaM; CDISC SDTM; SAS; TLF Generation
+150,Statistical Programmer,Statistical Programming,Medisphere CRO,Bengaluru,20.0,SQL,CDISC ADaM; CDISC SDTM; SAS; TLF Generation
+17,Clinical SAS Programmer,Statistical Programming,Aster Care Network,Delhi,20.0,SQL,CDISC ADaM; CDISC SDTM; SAS; TLF Generation
+188,Clinical SAS Programmer,Statistical Programming,TrialWorks CRO,Chennai,20.0,R,CDISC ADaM; CDISC SDTM; SAS; TLF Generation
+20,Senior Statistical Programmer,Statistical Programming,TrialWorks CRO,Mumbai,20.0,SQL,CDISC ADaM; CDISC SDTM; SAS; TLF Generation
+48,Senior Statistical Programmer,Statistical Programming,Helix Biosciences,Chennai,20.0,R,CDISC ADaM; CDISC SDTM; SAS; TLF Generation
+92,Statistical Programmer,Statistical Programming,Veritas Health AI,Hyderabad,20.0,R,CDISC ADaM; CDISC SDTM; SAS; TLF Generation
+109,Clinical SAS Programmer,Statistical Programming,Medisphere CRO,Pune,16.7,R,CDISC ADaM; CDISC SDTM; Regulatory Submissions; SAS; TLF Generation
+123,Statistical Programmer,Statistical Programming,InsightForge Analytics,Ahmedabad,16.7,SQL,CDISC ADaM; CDISC SDTM; Regulatory Submissions; SAS; TLF Generation
+129,Clinical SAS Programmer,Statistical Programming,ClinEdge Research,Hyderabad,16.7,R,CDISC ADaM; CDISC SDTM; Clinical Trials; SAS; TLF Generation
+156,Senior Statistical Programmer,Statistical Programming,ClinEdge Research,Bengaluru,16.7,SQL,CDISC ADaM; CDISC SDTM; Regulatory Submissions; SAS; TLF Generation
+159,Clinical SAS Programmer,Statistical Programming,ClinEdge Research,Mumbai,16.7,R,CDISC ADaM; CDISC SDTM; Regulatory Submissions; SAS; TLF Generation
+162,Clinical SAS Programmer,Statistical Programming,Helix Biosciences,Mumbai,16.7,SQL,CDISC ADaM; CDISC SDTM; Clinical Trials; SAS; TLF Generation
+165,Senior Statistical Programmer,Statistical Programming,CareBridge Health,Pune,16.7,R,CDISC ADaM; CDISC SDTM; Regulatory Submissions; SAS; TLF Generation
+173,Clinical SAS Programmer,Statistical Programming,Aster Care Network,Chennai,16.7,SQL,CDISC ADaM; CDISC SDTM; Clinical Trials; SAS; TLF Generation
+2,Statistical Programmer,Statistical Programming,ClinEdge Research,Bengaluru,16.7,SQL,CDISC ADaM; CDISC SDTM; Regulatory Submissions; SAS; TLF Generation
+36,Senior Statistical Programmer,Statistical Programming,Veritas Health AI,Chennai,16.7,R,CDISC ADaM; CDISC SDTM; Clinical Trials; SAS; TLF Generation
+43,Senior Statistical Programmer,Statistical Programming,Aster Care Network,Chennai,16.7,SQL,CDISC ADaM; CDISC SDTM; Regulatory Submissions; SAS; TLF Generation
+52,Statistical Programmer,Statistical Programming,TrialWorks CRO,Mumbai,16.7,R,CDISC ADaM; CDISC SDTM; Regulatory Submissions; SAS; TLF Generation
+6,Senior Statistical Programmer,Statistical Programming,DataNimbus,Hyderabad,16.7,R,CDISC ADaM; CDISC SDTM; Clinical Trials; SAS; TLF Generation
+136,Statistical Programmer,Statistical Programming,Helix Biosciences,Bengaluru,14.3,R,CDISC ADaM; CDISC SDTM; Clinical Trials; Regulatory Submissions; SAS; TLF Generation
+140,Statistical Programmer,Statistical Programming,InsightForge Analytics,Mumbai,14.3,R,CDISC ADaM; CDISC SDTM; Clinical Trials; Regulatory Submissions; SAS; TLF Generation
+69,Statistical Programmer,Statistical Programming,DataNimbus,Mumbai,14.3,SQL,CDISC ADaM; CDISC SDTM; Clinical Trials; Regulatory Submissions; SAS; TLF Generation
+15,Clinical SAS Programmer,Statistical Programming,ClinEdge Research,Pune,0.0,,CDISC ADaM; CDISC SDTM; Regulatory Submissions; SAS; TLF Generation
+167,Clinical SAS Programmer,Statistical Programming,Veritas Health AI,Ahmedabad,0.0,,CDISC ADaM; CDISC SDTM; Clinical Trials; Regulatory Submissions; SAS; TLF Generation
+195,Clinical SAS Programmer,Statistical Programming,Aster Care Network,Mumbai,0.0,,CDISC ADaM; CDISC SDTM; Regulatory Submissions; SAS; TLF Generation
+4,Senior Statistical Programmer,Statistical Programming,Veritas Health AI,Ahmedabad,0.0,,CDISC ADaM; CDISC SDTM; Regulatory Submissions; SAS; TLF Generation
+49,Senior Statistical Programmer,Statistical Programming,Veritas Health AI,Ahmedabad,0.0,,CDISC ADaM; CDISC SDTM; SAS; TLF Generation

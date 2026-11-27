@@ -1,0 +1,13 @@
+SAMPLE CV (made up, for testing only)
+
+Profile
+Data analyst with a statistics background, interested in healthcare and
+clinical research roles.
+
+Skills
+Python (pandas, scikit-learn), SQL, R, Power BI
+Hypothesis testing, regression, machine learning
+
+Projects
+- Salary analysis in R using ANOVA and regression
+- Dashboards in Power BI for sales reporting

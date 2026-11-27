@@ -1,0 +1,28 @@
+CV MATCH RESULTS
+================
+CV file: data/sample_cv.txt
+Skills found on CV: Hypothesis Testing, Machine Learning, Power BI, Python, R, Regression, SQL
+
+Average match by role family
+----------------------------------------
+Data Analytics              84.9%  (72 jobs)
+Data Science / AI           63.5%  (48 jobs)
+Biostatistics               56.9%  (29 jobs)
+Statistical Programming     20.5%  (51 jobs)
+
+Top 10 matching jobs
+----------------------------------------
+#1   Data Analyst @ TrialWorks CRO (Pune): 100.0%
+#10  Business Analyst @ Aster Care Network (Delhi): 100.0%
+#108 Data Analyst @ InsightForge Analytics (Bengaluru): 100.0%
+#116 Data Analyst @ Medisphere CRO (Ahmedabad): 100.0%
+#118 Business Analyst @ DataNimbus (Chennai): 100.0%
+#125 Data Analyst @ Veritas Health AI (Hyderabad): 100.0%
+#135 Healthcare Data Analyst @ InsightForge Analytics (Hyderabad): 100.0%
+#139 Healthcare Data Analyst @ DataNimbus (Ahmedabad): 100.0%
+#142 Business Analyst @ CareBridge Health (Delhi): 100.0%
+#152 Business Analyst @ Novara Pharma (Mumbai): 100.0%
+
+Skills missing most often in the 30 best-matching jobs
+----------------------------------------
+Tableau                 4 jobs

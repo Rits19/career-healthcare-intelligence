@@ -1,0 +1,34 @@
+SKILL EXTRACTION RESULTS
+========================
+Descriptions checked: 200
+
+Overall precision: 0.991
+Overall recall:    0.938
+Overall F1:        0.964
+
+Skill                     Recall  Precision  Missed
+---------------------------------------------------
+Hypothesis Testing          0.45       1.00      39
+Clinical Trials             0.68       1.00      20
+Regulatory Submissions      0.76       1.00       8
+SAS                         1.00       1.00       0
+R                           1.00       1.00       0
+Python                      1.00       1.00       0
+SQL                         1.00       1.00       0
+CDISC SDTM                  1.00       1.00       0
+CDISC ADaM                  1.00       1.00       0
+TLF Generation              1.00       1.00       0
+Regression                  1.00       1.00       0
+Survival Analysis           1.00       1.00       0
+Power BI                    1.00       1.00       0
+Tableau                     1.00       1.00       0
+Streamlit                   1.00       1.00       0
+Machine Learning            1.00       1.00       0
+NLP                         1.00       1.00       0
+LLMs                        1.00       0.77       0
+
+A few examples of skills the extractor missed:
+---------------------------------------------------
+[job 7] missed 'Hypothesis Testing'
+[job 12] missed 'Clinical Trials'
+[job 48] missed 'Regulatory Submissions'

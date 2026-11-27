@@ -1,0 +1,201 @@
+job_id,extracted_skills
+1,Power BI; Regression; SQL
+2,CDISC ADaM; CDISC SDTM; Regulatory Submissions; SAS; SQL; TLF Generation
+3,Machine Learning; NLP; Python
+4,CDISC ADaM; CDISC SDTM; Regulatory Submissions; SAS; TLF Generation
+5,Power BI; SQL; Tableau
+6,CDISC ADaM; CDISC SDTM; Clinical Trials; R; SAS; TLF Generation
+7,Clinical Trials; Regression; SAS
+8,LLMs; Machine Learning; Python; SQL
+9,Power BI; Python; SQL
+10,Power BI; Python; SQL
+11,LLMs; Machine Learning; NLP; Python; Regression; SQL; Streamlit
+12,R; Regression; SAS; Survival Analysis
+13,LLMs; Machine Learning; NLP; Python; Regression; SQL; Streamlit
+14,LLMs; Machine Learning; NLP; Python; Regression; SQL
+15,CDISC ADaM; CDISC SDTM; Regulatory Submissions; SAS; TLF Generation
+16,Power BI; Regression; SQL; Tableau
+17,CDISC ADaM; CDISC SDTM; SAS; SQL; TLF Generation
+18,Clinical Trials; Hypothesis Testing; Python; R; Regression; SAS; Survival Analysis
+19,Hypothesis Testing; Power BI; Python; Regression; SQL; Tableau
+20,CDISC ADaM; CDISC SDTM; SAS; SQL; TLF Generation
+21,LLMs; Machine Learning; NLP; Python; Regression; SQL; Streamlit
+22,Power BI; Regression; SQL
+23,Hypothesis Testing; Power BI; SQL; Tableau
+24,Machine Learning; Python; Regression; SQL
+25,LLMs; Machine Learning; NLP; Python; Regression; SQL; Streamlit
+26,CDISC ADaM; CDISC SDTM; R; SAS; SQL; TLF Generation
+27,Power BI; Python; Regression; SQL; Tableau
+28,LLMs; Machine Learning; Python; SQL
+29,LLMs; Machine Learning; NLP; Python; Regression; SQL; Streamlit
+30,CDISC ADaM; CDISC SDTM; Clinical Trials; R; Regulatory Submissions; SAS; SQL; TLF Generation
+31,Machine Learning; Python; Regression; SQL; Streamlit
+32,Hypothesis Testing; Power BI; Python; Regression; SQL; Tableau
+33,Machine Learning; Python; SQL; Streamlit
+34,LLMs; Machine Learning; Python; SQL; Streamlit
+35,CDISC ADaM; CDISC SDTM; R; Regulatory Submissions; SAS; SQL; TLF Generation
+36,CDISC ADaM; CDISC SDTM; Clinical Trials; R; SAS; TLF Generation
+37,Power BI; Python; SQL; Tableau
+38,CDISC ADaM; CDISC SDTM; Clinical Trials; R; Regulatory Submissions; SAS; SQL; TLF Generation
+39,LLMs; Machine Learning; NLP; Python; Regression; SQL; Streamlit
+40,Hypothesis Testing; Power BI; Python; Regression; SQL; Tableau
+41,LLMs; Machine Learning; Python; Regression; SQL
+42,LLMs; Machine Learning; Python; Regression; SQL; Streamlit
+43,CDISC ADaM; CDISC SDTM; Regulatory Submissions; SAS; SQL; TLF Generation
+44,Hypothesis Testing; Power BI; Python; Regression; SQL
+45,Hypothesis Testing; Power BI; Python; Regression; SQL; Tableau
+46,Clinical Trials; Python; R; Regression; SAS
+47,Power BI; Python; SQL
+48,CDISC ADaM; CDISC SDTM; R; SAS; TLF Generation
+49,CDISC ADaM; CDISC SDTM; SAS; TLF Generation
+50,Power BI; Python; SQL; Tableau
+51,Hypothesis Testing; Python; R; Regression; SAS; Survival Analysis
+52,CDISC ADaM; CDISC SDTM; R; Regulatory Submissions; SAS; TLF Generation
+53,Power BI; Python; Regression; SQL
+54,Clinical Trials; Python; Regression; Survival Analysis
+55,Clinical Trials; Regression; SAS
+56,CDISC ADaM; CDISC SDTM; Clinical Trials; R; SAS; SQL; TLF Generation
+57,Clinical Trials; Python; R; Regression; SAS; Survival Analysis
+58,Clinical Trials; Hypothesis Testing; Python; R; Regression; SAS; Survival Analysis
+59,LLMs; Machine Learning; NLP; Python; Regression; SQL; Streamlit
+60,Power BI; Python; SQL; Tableau
+61,CDISC ADaM; CDISC SDTM; R; SAS; SQL; TLF Generation
+62,LLMs; Machine Learning; NLP; Python; Regression
+63,LLMs; Machine Learning; Python; Regression; Streamlit
+64,Power BI; Python; Regression; SQL; Tableau
+65,Power BI; Python; Regression; SQL; Tableau
+66,R; Regression; SAS; Survival Analysis
+67,Power BI; Python; Regression; SQL; Tableau
+68,R; Regression; SAS; Survival Analysis
+69,CDISC ADaM; CDISC SDTM; Clinical Trials; Regulatory Submissions; SAS; SQL; TLF Generation
+70,Hypothesis Testing; Power BI; Regression; SQL; Tableau
+71,CDISC ADaM; CDISC SDTM; Clinical Trials; R; SAS; SQL; TLF Generation
+72,Clinical Trials; Python; R; Regression
+73,Power BI; SQL; Tableau
+74,Machine Learning; Python; SQL
+75,Power BI; Python; SQL
+76,Power BI; Python; Regression; SQL; Tableau
+77,Clinical Trials; R; Regression; SAS
+78,LLMs; Machine Learning; NLP; Python; Regression; SQL
+79,Hypothesis Testing; Power BI; Python; Regression; SQL; Tableau
+80,CDISC ADaM; CDISC SDTM; R; Regulatory Submissions; SAS; SQL; TLF Generation
+81,Power BI; Python; SQL
+82,LLMs; Machine Learning; Python; Regression
+83,Power BI; Python; SQL; Tableau
+84,CDISC ADaM; CDISC SDTM; R; Regulatory Submissions; SAS; SQL; TLF Generation
+85,Power BI; Python; SQL
+86,Power BI; Python; SQL
+87,LLMs; Machine Learning; NLP; Python; Regression; Streamlit
+88,Hypothesis Testing; Power BI; Python; SQL; Tableau
+89,LLMs; Machine Learning; Python
+90,Power BI; Python; SQL; Tableau
+91,LLMs; Machine Learning; NLP; Python; Regression
+92,CDISC ADaM; CDISC SDTM; R; SAS; TLF Generation
+93,Clinical Trials; Hypothesis Testing; Python; R; Regression; Survival Analysis
+94,LLMs; Machine Learning; NLP; Python; Regression
+95,CDISC ADaM; CDISC SDTM; Clinical Trials; R; Regulatory Submissions; SAS; SQL; TLF Generation
+96,Power BI; Python; Regression; SQL; Tableau
+97,Hypothesis Testing; Power BI; Python; SQL
+98,Hypothesis Testing; Power BI; Python; SQL; Tableau
+99,Power BI; Python; Regression; SQL; Tableau
+100,LLMs; Machine Learning; NLP; Python; Regression
+101,Hypothesis Testing; Power BI; Regression; SQL; Tableau
+102,Clinical Trials; Hypothesis Testing; Python; R; Regression; SAS; Survival Analysis
+103,CDISC ADaM; CDISC SDTM; Clinical Trials; R; SAS; SQL; TLF Generation
+104,CDISC ADaM; CDISC SDTM; SAS; SQL; TLF Generation
+105,Clinical Trials; Hypothesis Testing; Python; R; Regression; SAS; Survival Analysis
+106,LLMs; Machine Learning; Python; SQL; Streamlit
+107,CDISC ADaM; CDISC SDTM; R; SAS; SQL; TLF Generation
+108,Power BI; Python; Regression; SQL
+109,CDISC ADaM; CDISC SDTM; R; Regulatory Submissions; SAS; TLF Generation
+110,Power BI; Python; Regression; SQL; Tableau
+111,Hypothesis Testing; Power BI; Python; Regression; SQL; Tableau
+112,Hypothesis Testing; Power BI; SQL; Tableau
+113,Python; R; Regression; SAS; Survival Analysis
+114,Hypothesis Testing; Power BI; Regression; SQL; Tableau
+115,CDISC ADaM; CDISC SDTM; Clinical Trials; R; SAS; SQL; TLF Generation
+116,Power BI; SQL
+117,Power BI; Python; Regression; SQL; Tableau
+118,Power BI; Regression; SQL
+119,LLMs; Machine Learning; NLP; Python; Regression; SQL; Streamlit
+120,LLMs; Machine Learning; NLP; Python; Streamlit
+121,LLMs; Machine Learning; NLP; Python; Regression
+122,LLMs; Machine Learning; NLP; Python; Regression; SQL; Streamlit
+123,CDISC ADaM; CDISC SDTM; Regulatory Submissions; SAS; SQL; TLF Generation
+124,Hypothesis Testing; Power BI; SQL; Tableau
+125,Power BI; Python; SQL
+126,Machine Learning; NLP; Python; SQL
+127,CDISC ADaM; CDISC SDTM; R; SAS; TLF Generation
+128,Machine Learning; Python; Regression; SQL; Streamlit
+129,CDISC ADaM; CDISC SDTM; Clinical Trials; R; SAS; TLF Generation
+130,Hypothesis Testing; Power BI; Python; SQL; Tableau
+131,Clinical Trials; Python; R; Regression; SAS; Survival Analysis
+132,CDISC ADaM; CDISC SDTM; R; Regulatory Submissions; SAS; SQL; TLF Generation
+133,LLMs; Machine Learning; NLP; Python; Regression; SQL; Streamlit
+134,Hypothesis Testing; Python; R; Regression; Survival Analysis
+135,Hypothesis Testing; Power BI; Regression; SQL
+136,CDISC ADaM; CDISC SDTM; Clinical Trials; R; Regulatory Submissions; SAS; TLF Generation
+137,LLMs; Machine Learning; NLP; Python; Streamlit
+138,Power BI; Python; Regression; SQL; Tableau
+139,Hypothesis Testing; Power BI; Regression; SQL
+140,CDISC ADaM; CDISC SDTM; Clinical Trials; R; Regulatory Submissions; SAS; TLF Generation
+141,Power BI; SQL; Tableau
+142,Hypothesis Testing; Power BI; Regression; SQL
+143,CDISC ADaM; CDISC SDTM; R; Regulatory Submissions; SAS; SQL; TLF Generation
+144,Python; R; Regression; SAS
+145,Power BI; Regression; SQL; Tableau
+146,Machine Learning; NLP; Python; Regression; SQL; Streamlit
+147,Power BI; Python; Regression; SQL; Tableau
+148,LLMs; Machine Learning; NLP; Python; Regression; SQL
+149,Power BI; Python; Regression; SQL; Tableau
+150,CDISC ADaM; CDISC SDTM; SAS; SQL; TLF Generation
+151,CDISC ADaM; CDISC SDTM; Clinical Trials; R; SAS; SQL; TLF Generation
+152,Power BI; Regression; SQL
+153,Power BI; Python; SQL; Tableau
+154,Clinical Trials; Regression; SAS; Survival Analysis
+155,LLMs; Machine Learning; NLP; Python; Regression; SQL; Streamlit
+156,CDISC ADaM; CDISC SDTM; Regulatory Submissions; SAS; SQL; TLF Generation
+157,CDISC ADaM; CDISC SDTM; Clinical Trials; R; SAS; SQL; TLF Generation
+158,LLMs; Machine Learning; NLP; Python
+159,CDISC ADaM; CDISC SDTM; R; Regulatory Submissions; SAS; TLF Generation
+160,Clinical Trials; Regression; SAS
+161,Power BI; Python; Regression; SQL; Tableau
+162,CDISC ADaM; CDISC SDTM; Clinical Trials; SAS; SQL; TLF Generation
+163,LLMs; Machine Learning; NLP; Python; Regression
+164,LLMs; Machine Learning; NLP; Python; SQL; Streamlit
+165,CDISC ADaM; CDISC SDTM; R; Regulatory Submissions; SAS; TLF Generation
+166,Power BI; Python; SQL; Tableau
+167,CDISC ADaM; CDISC SDTM; Clinical Trials; Regulatory Submissions; SAS; TLF Generation
+168,Power BI; SQL; Tableau
+169,Power BI; Python; Regression; SQL; Tableau
+170,Power BI; Python; SQL
+171,Clinical Trials; Hypothesis Testing; Python; R; Regression; Survival Analysis
+172,Hypothesis Testing; Power BI; Python; Regression; SQL; Tableau
+173,CDISC ADaM; CDISC SDTM; Clinical Trials; SAS; SQL; TLF Generation
+174,Python; Regression
+175,Machine Learning; NLP; Python; Streamlit
+176,CDISC ADaM; CDISC SDTM; R; SAS; SQL; TLF Generation
+177,Power BI; Python; Regression; SQL; Tableau
+178,Power BI; Regression; SQL; Tableau
+179,Power BI; Python; Regression; SQL; Tableau
+180,LLMs; Machine Learning; Python
+181,LLMs; Machine Learning; NLP; Python
+182,LLMs; Machine Learning; Python; Regression; SQL; Streamlit
+183,Hypothesis Testing; Power BI; SQL; Tableau
+184,CDISC ADaM; CDISC SDTM; Clinical Trials; R; SAS; SQL; TLF Generation
+185,Python; R; Regression; SAS; Survival Analysis
+186,Power BI; Regression; SQL
+187,LLMs; Machine Learning; NLP; Python; Regression; SQL
+188,CDISC ADaM; CDISC SDTM; R; SAS; TLF Generation
+189,CDISC ADaM; CDISC SDTM; Clinical Trials; R; Regulatory Submissions; SAS; SQL; TLF Generation
+190,Power BI; Python; SQL; Tableau
+191,Clinical Trials; Python; R; Regression; SAS
+192,Hypothesis Testing; Power BI; SQL
+193,Power BI; Python; Regression; SQL; Tableau
+194,LLMs; Machine Learning; Python; Regression; SQL; Streamlit
+195,CDISC ADaM; CDISC SDTM; Regulatory Submissions; SAS; TLF Generation
+196,Clinical Trials; Python; R; Regression; Survival Analysis
+197,CDISC ADaM; CDISC SDTM; Clinical Trials; R; Regulatory Submissions; SAS; SQL; TLF Generation
+198,CDISC ADaM; CDISC SDTM; Clinical Trials; R; Regulatory Submissions; SAS; SQL; TLF Generation
+199,Clinical Trials; Python; R; Regression; SAS; Survival Analysis
+200,Clinical Trials; Hypothesis Testing; Python; R; Regression; Survival Analysis
