@@ -54,6 +54,7 @@ To try your own CV, save it as a text file and run `python3 python/04_cv_matcher
 ```bash
 streamlit run dashboard/app.py
 ```
+![Power BI overview](powerbi/powerbi_overview.png)
 
 ## Phase 2: what I tested in R
 
@@ -98,7 +99,7 @@ I built the same story twice, because analytics roles use both kinds of tools.
 
 **Streamlit app** (`dashboard/app.py`): four tabs for an overview, salary, skills and the CV matcher. The sidebar filters (role family, industry, work mode, experience) change every chart. In the CV tab you can paste your own skills and see which jobs fit and what's missing.
 
-**Power BI report** (`powerbi/`): I prepared three clean tables and wrote down the data model, the DAX measures and the page layout in `POWERBI_GUIDE.md`, so the report can be rebuilt from scratch.
+**Power BI report** (`powerbi/`): I prepared three clean tables and wrote down the data model, the DAX measures and the page layout in `POWERBI_GUIDE.md`, so the report can be rebuilt from scratch. "I built a one-page overview report from these tables."
 
 ## What I'd do next
 
