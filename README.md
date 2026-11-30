@@ -11,7 +11,7 @@ I want to work in statistical programming and biostatistics, so I started wonder
 - [x] **Phase 1: SQL database.** Tables for companies, jobs and skills, plus eight analysis queries
 - [x] **Phase 2: R analysis.** Salary comparisons, hypothesis tests, regression
 - [x] **Phase 3: Skill extraction and CV matching.** Python
-- [ ] **Phase 4: Dashboards.** Streamlit app is done, Power BI report is in progress
+- [x] **Phase 4: Dashboards.** Streamlit app and a one-page Power BI overview
 - [ ] **Phase 5: Healthcare module.** Public or synthetic clinical data, CDISC style
 
 ## What's in the folders
@@ -23,7 +23,7 @@ data/       CSV files, job descriptions, extracted skills, sample CV
 R/          analysis script (Phase 2)
 python/     skill extractor and CV matcher (Phase 3)
 dashboard/  Streamlit app (Phase 4)
-powerbi/    prepared tables and a build guide for the Power BI report (Phase 4)
+powerbi/    the Power BI report, a screenshot, prepared tables and a build guide (Phase 4)
 plots/      charts from the R script
 results/    text output from the R and Python scripts
 ```
@@ -54,7 +54,6 @@ To try your own CV, save it as a text file and run `python3 python/04_cv_matcher
 ```bash
 streamlit run dashboard/app.py
 ```
-![Power BI overview](powerbi/powerbi_overview.png)
 
 ## Phase 2: what I tested in R
 
@@ -95,11 +94,13 @@ What I learned from where it went wrong:
 
 ## Phase 4: dashboards
 
-I built the same story twice, because analytics roles use both kinds of tools.
+I built dashboards in two tools, because analytics roles use both.
 
 **Streamlit app** (`dashboard/app.py`): four tabs for an overview, salary, skills and the CV matcher. The sidebar filters (role family, industry, work mode, experience) change every chart. In the CV tab you can paste your own skills and see which jobs fit and what's missing.
 
-**Power BI report** (`powerbi/`): I prepared three clean tables and wrote down the data model, the DAX measures and the page layout in `POWERBI_GUIDE.md`, so the report can be rebuilt from scratch. "I built a one-page overview report from these tables."
+**Power BI report** (`powerbi/`): a one-page overview built from three prepared tables, showing job postings and average salary by role family. `POWERBI_GUIDE.md` has the plan for extending it with more pages.
+
+![Power BI overview](powerbi/powerbi_overview.png)
 
 ## What I'd do next
 
