@@ -1,0 +1,23 @@
+Table 14.2.1  NT-proBNP (pg/mL): change from baseline by visit, Safety population
+
+Visit / statistic                   Placebo           Drug 10 mg                      
+------------------------------------------------------------------------
+WEEK 4
+  n                                 60                59                              
+  Mean change (SD)                  -57 (304)         -348 (331)                      
+  Mean % change                     -1.2%             -24.1%                          
+WEEK 12
+  n                                 59                53                              
+  Mean change (SD)                  -120 (348)        -397 (238)                      
+  Mean % change                     -8.8%             -32.5%                          
+WEEK 24
+  n                                 57                45                              
+  Mean change (SD)                  -52 (276)         -590 (369)                      
+  Mean % change                     -4.4%             -45.0%                          
+
+Primary analysis at Week 24 (ANCOVA on log scale, adjusted for log baseline)
+------------------------------------------------------------------------
+Subjects analysed: 102 (Placebo 57, Drug 45)
+Geometric mean ratio, Drug vs Placebo: 0.57 (95% CI 0.53 to 0.62), p < 0.001
+That is a 43% lower NT-proBNP on the drug (95% CI 38% to 47%).
+Note: patients who dropped out before Week 24 are not in this analysis (completers only).

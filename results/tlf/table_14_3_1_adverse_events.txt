@@ -1,0 +1,22 @@
+Table 14.3.1  Overview of treatment-emergent adverse events (TEAEs), Safety population
+Subjects with at least one event, n (%). P-value: Fisher's exact test.
+
+                                    Placebo (N=60)    Drug 10 mg (N=60) P-value       
+--------------------------------------------------------------------------------------
+Any treatment-emergent AE           23 (38.3%)        36 (60.0%)        0.028         
+Any related TEAE                    5 (8.3%)          21 (35.0%)        <0.001        
+Any serious TEAE                    1 (1.7%)          5 (8.3%)          0.207         
+Any severe TEAE                     3 (5.0%)          4 (6.7%)          1.000         
+
+By preferred term (most frequent first)
+--------------------------------------------------------------------------------------
+  Cough                             5 (8.3%)          8 (13.3%)                       
+  Nausea                            4 (6.7%)          9 (15.0%)                       
+  Fatigue                           5 (8.3%)          6 (10.0%)                       
+  Peripheral oedema                 5 (8.3%)          5 (8.3%)                        
+  Dizziness                         2 (3.3%)          7 (11.7%)                       
+  Hyperkalaemia                     2 (3.3%)          7 (11.7%)                       
+  Hypotension                       1 (1.7%)          8 (13.3%)                       
+  Diarrhoea                         3 (5.0%)          5 (8.3%)                        
+  Headache                          4 (6.7%)          4 (6.7%)                        
+  Palpitations                      2 (3.3%)          3 (5.0%)                        

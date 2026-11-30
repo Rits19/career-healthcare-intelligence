@@ -1,0 +1,9 @@
+Listing 16.2.7  Serious treatment-emergent adverse events
+
+         USUBJID     TRT01P           AEDECOD    AESEV       AEREL      ASTDT ASTDY
+ HFSYN01-101-049 Drug 10 mg       Hypotension     MILD NOT RELATED 2025-11-07   137
+ HFSYN01-103-051    Placebo Peripheral oedema MODERATE NOT RELATED 2025-07-08    27
+ HFSYN01-104-034 Drug 10 mg             Cough     MILD NOT RELATED 2025-08-28    66
+ HFSYN01-104-106 Drug 10 mg            Nausea     MILD NOT RELATED 2025-07-21    63
+ HFSYN01-104-112 Drug 10 mg         Dizziness     MILD NOT RELATED 2025-06-24    24
+ HFSYN01-105-107 Drug 10 mg       Hypotension MODERATE NOT RELATED 2025-07-23   105
