@@ -1,0 +1,26 @@
+Table 14.2.2  NT-proBNP: MMRM treatment effect by visit (Safety population)
+
+Subjects in the model: 119 | post-baseline observations: 333
+Model: log(NT-proBNP) ~ treatment*visit + log(baseline)*visit, unstructured covariance, REML
+Degrees of freedom: 324 (observations minus fixed effects)
+
+Visit    n Pbo   n Drug  LS GM Pbo     LS GM Drug    Ratio Drug/Pbo (95% CI)   P       
+---------------------------------------------------------------------------------------
+WEEK 4   60      59      1187.1        899.2         0.757 (0.705 to 0.813)    <0.001  
+WEEK 12  59      53      1091.6        808.3         0.740 (0.688 to 0.796)    <0.001  
+WEEK 24  57      45      1149.2        650.5         0.566 (0.522 to 0.614)    <0.001  
+
+Log-scale contrast (Drug minus Placebo), for checking against SAS:
+  WEEK 4    estimate -0.27776   std error 0.03623
+  WEEK 12   estimate -0.30050   std error 0.03703
+  WEEK 24   estimate -0.56901   std error 0.04146
+
+Week 24, same question two ways:
+  MMRM (everyone's data, 102 at Week 24):  ratio 0.566 (0.522 to 0.614)
+  Completers ANCOVA (Table 14.2.1):       ratio 0.570 (0.525 to 0.619)
+
+Estimated covariance between visits (log scale), one person with all three visits:
+        [,1]    [,2]    [,3]
+[1,]  0.0388 -0.0019 -0.0021
+[2,] -0.0019  0.0379 -0.0065
+[3,] -0.0021 -0.0065  0.0428

@@ -7,6 +7,7 @@ These do the same job as the R programs, so the two can be compared (double prog
 | `R/05_sdtm_to_adam.R` | `sas/05_sdtm_to_adam.sas` | SDTM-style CSVs to ADSL, ADAE, ADLB |
 | `R/06_tlf_programs.R` | `sas/06_tlf_programs.sas` | Tables, listing, figure |
 | (compare step) | `sas/07_compare_with_r.sas` | `PROC COMPARE` of R vs SAS ADaM datasets |
+| `R/07_mmrm.R` | `sas/08_mmrm.sas` | MMRM for NT-proBNP (`nlme` in R, `PROC MIXED` in SAS) |
 
 ## How to run
 1. Put the project folder somewhere on your computer.
@@ -41,8 +42,20 @@ After running `06`, these should match:
 
 After running `07`, each `PROC COMPARE` report should say that no unequal values were found.
 
+After running `08`, these should match (log scale, Drug minus Placebo):
+
+| Visit | Estimate | Std error | Ratio (95% CI) |
+|---|---|---|---|
+| Week 4 | -0.27776 | 0.03623 | 0.757 (0.705 to 0.813) |
+| Week 12 | -0.30050 | 0.03703 | 0.740 (0.688 to 0.796) |
+| Week 24 | -0.56901 | 0.04146 | 0.566 (0.522 to 0.614) |
+
+The model uses 119 subjects, 333 observations and 324 degrees of freedom.
+
 ## Things that may need a small fix
-- **Tested.** These ran in SAS OnDemand for Academics. Programs 05 and 07 ran cleanly, and program 06 ran after one fix (the `results` folder is now created before `results/sas`). The numbers matched the R results.
+- **Tested.** These ran in SAS OnDemand for Academics. Programs 05, 07 and 08 ran cleanly, and program 06 ran after one fix (the `results` folder is now created before `results/sas`). The numbers matched the R results.
+- **Visit order in PROC MIXED.** SAS sorts class levels by their formatted labels, so the visits come out as Week 12, Week 24, Week 4. That only affects how the covariance parameters are numbered, not the treatment effects.
+- **Degrees of freedom in 08.** The program uses `ddfm=residual` so it matches R's `nlme`. A real analysis would normally use Kenward-Roger (`ddfm=kr`).
 - **Warnings about expected counts.** `PROC FREQ` warns that chi-square may not be valid when counts are small. That's expected here, and the Fisher's exact test is the result to read.
 - **SAS OnDemand paths.** In the browser version, upload the files to your SAS home folder and set `root` to something like `/home/u12345678/career-healthcare-intelligence`.
 - **Line endings.** If a CSV is read as one long row, or the last column looks wrong, add `termstr=crlf` (or `termstr=lf`) to that `infile` statement.

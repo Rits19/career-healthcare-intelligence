@@ -62,6 +62,7 @@ streamlit run dashboard/app.py
 python3 scripts/generate_sdtm.py
 Rscript R/05_sdtm_to_adam.R
 Rscript R/06_tlf_programs.R
+Rscript R/07_mmrm.R
 ```
 The SAS versions are in `sas/`, with instructions in `sas/README.md`.
 
@@ -120,7 +121,8 @@ The steps mirror how it's done in industry:
 1. `scripts/generate_sdtm.py` creates SDTM-style datasets: demographics (DM), adverse events (AE) and labs (LB, with NT-proBNP, a heart failure marker)
 2. `R/05_sdtm_to_adam.R` turns them into analysis-ready ADaM-style datasets: ADSL (one row per subject), ADAE (with a treatment-emergent flag) and ADLB (with baseline and change from baseline)
 3. `R/06_tlf_programs.R` produces the tables, a listing and a figure, saved in `results/tlf/` and `plots/`
-4. `sas/` has SAS versions of the same programs. I ran them in SAS OnDemand for Academics and compared them with the R results
+4. `R/07_mmrm.R` fits a mixed model for repeated measures (MMRM), which uses everyone's data including people who dropped out
+5. `sas/` has SAS versions of the same programs, including the MMRM with `PROC MIXED`. I ran them in SAS OnDemand for Academics and compared them with the R results
 
 What the outputs show (on made-up data, which I built so that the drug works):
 - NT-proBNP fell about 43% more on the drug than on placebo at Week 24 (geometric mean ratio 0.57, 95% CI 0.53 to 0.62), adjusting for baseline
@@ -129,18 +131,20 @@ What the outputs show (on made-up data, which I built so that the drug works):
 
 ![NT-proBNP over time](plots/fig_14_2_1_ntprobnp.png)
 
-**R vs SAS:** the ADSL, ADAE and ADLB datasets built in SAS matched the R ones on every variable (`PROC COMPARE` found no unequal values in 120, 104 and 453 records). The tables matched on every number I checked: age, sex, adverse event counts, the Fisher p-values, the Week 24 change from baseline and the NT-proBNP ratio of 0.57 (95% CI 0.53 to 0.62).
+**Handling dropouts with an MMRM:** the Week 24 table above only uses the 102 people who finished, so I also fitted an MMRM on all 333 post-baseline results from 119 people (log NT-proBNP, treatment by visit, baseline by visit, unstructured covariance). The drug-to-placebo ratio was 0.757 at Week 4, 0.740 at Week 12 and 0.566 at Week 24 (95% CI 0.522 to 0.614). The completers-only answer at Week 24 was 0.570, almost the same. That's expected here, because dropout in my made-up data is random and unrelated to NT-proBNP. In a real trial people often leave because the treatment isn't working, and that's where completers-only gets misleading and an MMRM helps.
+
+**R vs SAS:** the ADSL, ADAE and ADLB datasets built in SAS matched the R ones on every variable (`PROC COMPARE` found no unequal values in 120, 104 and 453 records). The tables matched on every number I checked: age, sex, adverse event counts, the Fisher p-values, the Week 24 change from baseline and the NT-proBNP ratio of 0.57 (95% CI 0.53 to 0.62). The MMRM from R (`nlme`) and SAS (`PROC MIXED`) gave the same treatment effects and standard errors at all three visits, and the same covariance estimates.
 
 Limits I want to be upfront about:
 - The datasets are **CDISC-style, not CDISC-compliant**. They use the standard variable names, but I haven't validated them with a tool like Pinnacle21, and there's no define.xml
 - Adverse event terms are plain text, not coded with real MedDRA
 - The R and SAS programs follow the same logic, so the match shows that they agree with each other. It doesn't prove the logic itself is right. Proper double programming has two people writing their programs independently
-- The Week 24 analysis only uses people who finished (102 of 120, with more dropouts on the drug), so it ignores the missing data problem that real trials have to handle properly
+- The main Week 24 table only uses people who finished (102 of 120, with more dropouts on the drug). The MMRM uses everyone's available data, but it assumes the missing data are missing at random, and my dropouts are random by construction, so the two agree. Real dropout is rarely that tidy
 
 ## What I'd do next
 
 - Replace the keyword lists with an NLP or LLM approach and compare it against the F1 score above
-- Handle the dropouts properly with a mixed model for repeated measures (MMRM)
+- Test how sensitive the MMRM is if dropouts are linked to the outcome, as in a real trial
 - Extend the Power BI report with skills and CV-match pages
 
 ## SQL topics practised
