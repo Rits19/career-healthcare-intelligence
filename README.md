@@ -1,6 +1,6 @@
 # Career & Healthcare Intelligence Platform
 
-I want to work in statistical programming and biostatistics, so I started wondering what employers in that space actually ask for, and how close my own skills are to it. This project is my attempt to answer that with SQL, R and Python, one phase at a time.
+I want to work in statistical programming and biostatistics, so I started wondering what employers in that space actually ask for, and how close my own skills are to it. This project is my attempt to answer that with SQL, R, SAS and Python, one phase at a time.
 
 **Live demo:** https://career-healthcare-intelligence.streamlit.app
 
@@ -12,7 +12,7 @@ I want to work in statistical programming and biostatistics, so I started wonder
 - [x] **Phase 2: R analysis.** Salary comparisons, hypothesis tests, regression
 - [x] **Phase 3: Skill extraction and CV matching.** Python
 - [x] **Phase 4: Dashboards.** Streamlit app and a one-page Power BI overview
-- [x] **Phase 5: Healthcare module.** Synthetic heart failure trial in SDTM/ADaM style, with TLF programs in R
+- [x] **Phase 5: Healthcare module.** Synthetic heart failure trial in SDTM/ADaM style, with TLF programs and an MMRM in R, plus SAS versions checked against R
 
 ## What's in the folders
 
